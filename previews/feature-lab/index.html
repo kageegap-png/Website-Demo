@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feature Lab – 14 website features you can try | demo by Kyle Agee</title>
+<meta name="description" content="Feature Lab: a hands-on demo of 14 website features (animations, video hero, before/after slider, menu filter, quote calculator, open-now badge, galleries and more) so you can pick what fits your business.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/theme.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the demos</a>
+
+<div class="topbar" id="topbar">
+  <div class="wrap topbar-row">
+    <span class="label"><i aria-hidden="true"></i>Feature Lab – demo by Kyle Agee</span>
+    <button class="icon-btn" id="theme-quick" type="button" aria-label="Switch to dark mode">
+      <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
+  </div>
+  <nav aria-label="Jump to a feature">
+    <ol class="jump" id="jump" style="list-style:none">
+      <li style="display:contents"><a href="#f1"><b>1</b><span class="t">Scroll animations</span></a></li>
+      <li style="display:contents"><a href="#f2"><b>2</b><span class="t">Video hero</span></a></li>
+      <li style="display:contents"><a href="#f3"><b>3</b><span class="t">Parallax</span></a></li>
+      <li style="display:contents"><a href="#f4"><b>4</b><span class="t">Before/after</span></a></li>
+      <li style="display:contents"><a href="#f5"><b>5</b><span class="t">Hover cards</span></a></li>
+      <li style="display:contents"><a href="#f6"><b>6</b><span class="t">Menu tabs</span></a></li>
+      <li style="display:contents"><a href="#f7"><b>7</b><span class="t">Quote calculator</span></a></li>
+      <li style="display:contents"><a href="#f8"><b>8</b><span class="t">Open now</span></a></li>
+      <li style="display:contents"><a href="#f9"><b>9</b><span class="t">Lightbox</span></a></li>
+      <li style="display:contents"><a href="#f10"><b>10</b><span class="t">Reviews</span></a></li>
+      <li style="display:contents"><a href="#f11"><b>11</b><span class="t">Mobile bar</span></a></li>
+      <li style="display:contents"><a href="#f12"><b>12</b><span class="t">Booking buttons</span></a></li>
+      <li style="display:contents"><a href="#f13"><b>13</b><span class="t">Instagram feed</span></a></li>
+      <li style="display:contents"><a href="#f14"><b>14</b><span class="t">Dark mode &amp; fonts</span></a></li>
+    </ol>
+  </nav>
+</div>
+
+<header class="intro">
+  <div class="wrap">
+    <p class="eyebrow">Feature Lab · Phoenix, AZ</p>
+    <h1>Try the features. Pick what fits.</h1>
+    <p class="lead">Fourteen small, working website features in one page. Poke at each one (on your phone too), then tap <strong>☆ Shortlist</strong> on the ones you'd want on your own site.</p>
+    <ul class="tips">
+      <li><strong>Everything is a demo.</strong> Menu items, prices, reviews, hours, numbers and links are examples or placeholders.</li>
+      <li><strong>Use the jump bar</strong> at the top to hop between features.</li>
+      <li><strong>Phone tip:</strong> at phone width a Call / Text / Directions bar sticks to the bottom (feature 11).</li>
+    </ul>
+    <div class="picks" id="picks" aria-live="polite">
+      <span><strong>Your shortlist:</strong> <span id="picks-list">nothing yet – tap ☆ Shortlist on a feature</span></span>
+      <button class="btn ghost small" id="picks-clear" type="button" hidden>Clear</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 1 -->
+<section class="feature" id="f1" aria-labelledby="t1"><div class="wrap">
+  <div class="f-head">
+    <div class="f-num" aria-hidden="true">1</div>
+    <h2 id="t1">Scroll fade / slide-in animations</h2>
+    <p class="cap">Content glides in as visitors scroll. <strong>Suits:</strong> restaurants, salons, contractors and any brochure-style site that wants to feel polished.</p>
+    <button class="pick" type="button" aria-pressed="false" data-pick="1">☆ Shortlist</button>
+  </div>
+  <div class="demo">
+    <div class="reveal-grid" id="reveal-grid">
+      <article class="rv" data-anim="up"><b>FADE UP</b><h3>Our services</h3><p>Cards rise into place with a soft fade.</p></article>
+      <article class="rv" data-anim="left" style="--d:.1s"><b>SLIDE FROM LEFT</b><h3>About us</h3><p>Great for alternating story blocks.</p></article>
+      <article class="rv" data-anim="right" style="--d:.2s"><b>SLIDE FROM RIGHT</b><h3>Why choose us</h3><p>Pairs nicely with the left-slide.</p></article>
+      <article class="rv" data-anim="zoom"><b>ZOOM IN</b><h3>Featured work</h3><p>A gentle scale-up for highlights.</p></article>
+      <article class="rv" data-anim="up" style="--d:.12s"><b>STAGGERED</b><h3>Fast turnaround</h3><p>Small delays make groups feel choreographed.</p></article>
+      <article class="rv" data-anim="up" style="--d:.24s"><b>STAGGERED</b><h3>Local &amp; friendly</h3><p>Respects "reduce motion" device settings.</p></article>
+    </div>
+    <div class="demo-actions"><button class="btn" id="replay" type="button">↻ Replay animation</button><span class="clock">Or scroll away and back.</span></div>
+    <p class="try">scroll up and down past the cards, or press Replay. With "reduce motion" on, items simply appear.</p>
+  </div>
+</div></section>
+
+<!-- 2 -->
+<section class="feature" id="f2" aria-labelledby="t2"><div class="wrap">
+  <div class="f-head">
+    <div class="f-num" aria-hidden="true">2</div>
+    <h2 id="t2">Looping video hero</h2>
+    <p class="cap">A short, silent clip behind your headline for instant atmosphere. <strong>Suits:</strong> restaurants, bakeries, gyms, venues, photographers and event companies.</p>
+    <button class="pick" type="button" aria-pressed="false" data-pick="2">☆ Shortlist</button>
+  </div>
+  <div class="demo">
+    <div class="vhero">
+      <video id="hero-video" muted loop playsinline autoplay preload="metadata" poster="media/hero-poster.jpg" aria-label="Decorative looping video of cookies baking in an oven">
+        <source src="media/hero.webm" type="video/webm">
+        <source src="media/hero.mp4" type="video/mp4">
+      </video>
+      <button class="icon-btn pp" id="video-pp" type="button" aria-label="Pause background video">❚❚</button>
+      <div class="vhero-copy">
+        <span class="tag">Sample headline</span>
+        <h3>Fresh from the oven, every day.</h3>
+        <p>Your tagline and a clear call to action sit on top of the video.</p>
+        <a class="btn" href="#f12" data-demo-link>Order now</a>
+      </div>
+    </div>
+    <p class="note">Clip: an 8-second silent loop (about 140 KB WebM / 250 KB MP4) with a poster image. Visitors who prefer reduced motion get the still poster (press play to start it).</p>
+    <p class="try">use the pause/play button; on phones the clip autoplays inline (muted).</p>
+  </div>
+</div></section>
+
+<!-- 3 -->
+<section class="feature" id="f3" aria-labelledby="t3"><div class="wrap">
+  <div class="f-head">
+    <div class="f-num" aria-hidden="true">3</div>
+    <h2 id="t3">Parallax background</h2>
+    <p class="cap">A background that drifts slower than the page for depth. <strong>Suits:</strong> real estate, HVAC and home services, travel, tourism and "about us" banners.</p>
+    <button class="pick" type="button" aria-pressed="false" data-pick="3">☆ Shortlist</button>
+  </div>
+  <div class="demo">
+    <div class="parallax" id="parallax">
+      <div class="px-layer" data-speed="0.18"><img src="images/phoenix-skyline.jpg" width="1500" height="688" alt="Phoenix skyline silhouetted against an orange sunset sky" loading="lazy" decoding="async"></div>
+      <div class="px-sun" data-speed="0.35" aria-hidden="true"></div>
+      <div class="px-copy">
+        <span class="tag">Sample headline</span>
+        <h3>Serving the Valley of the Sun</h3>
+        <p>Scroll slowly past this banner – the photo and glow move at different speeds.</p>
+      </div>
+    </div>
+    <p class="note">Built with a lightweight transform (no <code>background-attachment: fixed</code>, which breaks on iPhones). With reduced motion, or if JS is off, it's a normal static banner.</p>
+    <p class="try">scroll up and down slowly with this banner on screen.</p>
+  </div>
+</div></section>
+
+<!-- 4 -->
+<section class="feature" id="f4" aria-labelledby="t4"><div class="wrap">
+  <div class="f-head">
+    <div class="f-num" aria-hidden="true">4</div>
+    <h2 id="t4">Before / after drag slider</h2>
+    <p class="cap">Show the transformation by dragging a divider. <strong>Suits:</strong> auto detailing, remodeling, landscaping, cleaning, barbers, salons, med-spas and painters.</p>
+    <button class="pick" type="button" aria-pressed="false" data-pick="4">☆ Shortlist</button>
+  </div>
+  <div class="demo">
+    <div class="ba" id="ba">
+      <img src="images/hero-smash.jpg" width="1200" height="789" alt="After: bright, sharp photo of a double smash burger with fries" loading="lazy" decoding="async" draggable="false">
+      <div class="before"><img src="images/hero-smash.jpg" width="1200" height="789" alt="Before: the same photo, dull and soft" loading="lazy" decoding="async" draggable="false"></div>
+      <span class="ba-tag l">BEFORE</span><span class="ba-tag r">AFTER</span>
+      <div class="ba-line" aria-hidden="true"></div>
+      <button class="ba-knob" id="ba-knob" type="button" role="slider" aria-label="Before and after divider" aria-orientation="horizontal" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="50 percent before">⇆</button>
+    </div>
+    <p class="note"><span class="tag">Demo</span> One photo with a simulated dull "before" – a real project would use your own matching before/after pair.</p>
+    <p class="try">drag with a mouse or finger, click anywhere on the photo, or focus the handle and use ← → (Home / End jump to the ends).</p>
+  </div>
+</div></section>
+
+<!-- 5 -->
+<section class="feature" id="f5" aria-labelledby="t5"><div class="wrap">
+  <div class="f-head">
+    <div class="f-num" aria-hidden="true">5</div>
+    <h2 id="t5">Hover lift / zoom / flip cards</h2>
+    <p class="cap">Cards that react to the cursor (and to taps on touch screens). <strong>Suits:</strong> service lists, team pages, product grids, menus and portfolios.</p>
+    <button class="pick" type="button" aria-pressed="false" data-pick="5">☆ Shortlist</button>
+  </div>
+  <div class="demo">
+    <div class="cards">
+      <h3 class="sub">Lift on hover</h3>
+      <article class="card lift"><img src="images/classic.jpg" width="1200" height="800" alt="Cheeseburger on a white background" loading="lazy" decoding="async"><div class="cb"><h4>Classic</h4><p>Sample card text for a service or product.</p><a href="#f5" data-demo-link>Learn more →</a></div></article>
+      <article class="card lift"><img src="images/fries.jpg" width="1200" height="801" alt="A basket of golden french fries" loading="lazy" decoding="async"><div class="cb"><h4>Fries</h4><p>The whole card rises with a soft shadow.</p><a href="#f5" data-demo-link>Learn more →</a></div></article>
+      <article class="card lift"><img src="images/shake.jpg" width="1200" height="800" alt="Strawberry milkshake in a tall glass" loading="lazy" decoding="async"><div class="cb"><h4>Shake</h4><p>Also triggers on keyboard focus.</p><a href="#f5" data-demo-link>Learn more →</a></div></article>
+    </div>
+    <div class="cards">
+      <h3 class="sub">Image zoom on hover</h3>
+      <article class="card zoom"><div class="zi"><img src="images/sriracha-smash.jpg" width="1200" height="900" alt="Sriracha double smash burger with fries" loading="lazy" decoding="async"></div><div class="cb"><h4>Smash stack</h4><p>Photo zooms inside its frame.</p><a href="#f5" data-demo-link>Learn more →</a></div></article>
+      <article class="card zoom"><div class="zi"><img src="images/steak-frites.jpg" width="1200" height="849" alt="Sliced steak with fries and salad" loading="lazy" decoding="async"></div><div class="cb"><h4>Steak &amp; frites</h4><p>Great for portfolios.</p><a href="#f5" data-demo-link>Learn more →</a></div></article>
+      <article class="card zoom"><div class="zi"><img src="images/cocktail.jpg" width="1200" height="795" alt="Red cocktail with an orange twist" loading="lazy" decoding="async"></div><div class="cb"><h4>House cocktail</h4><p>Subtle motion, big polish.</p><a href="#f5" data-demo-link>Learn more →</a></div></article>
+    </div>
+    <div class="cards">
+      <h3 class="sub">Flip: hover, focus, or tap</h3>
+      <button class="flip" type="button" aria-pressed="false" aria-label="Flip card: Bacon avocado"><span class="flip-in"><span class="face f"><img src="images/bacon-avocado.jpg" width="1200" height="800" alt="" loading="lazy" decoding="async"><span>Bacon avocado</span><em>Tap to flip</em></span><span class="face b"><strong>Back of card</strong><span>Sample details, hours or a price list go here.</span><span class="tag" style="align-self:flex-start">Sample text</span></span></span></button>
+      <button class="flip" type="button" aria-pressed="false" aria-label="Flip card: Veggie burger"><span class="flip-in"><span class="face f"><img src="images/veggie.jpg" width="1200" height="904" alt="" loading="lazy" decoding="async"><span>Plant-based burger</span><em>Tap to flip</em></span><span class="face b"><strong>Team member bio?</strong><span>Flip cards also work well for staff, before/after facts or FAQs.</span><span class="tag" style="align-self:flex-start">Sample text</span></span></span></button>
+      <button class="flip" type="button" aria-pressed="false" aria-label="Flip card: Red lemonade"><span class="flip-in"><span class="face f"><img src="images/lemonade.jpg" width="904" height="1200" alt="" loading="lazy" decoding="async" style="object-position:center 40%"><span>Red lemonade</span><em>Tap to flip</em></span><span class="face b"><strong>Quick facts</strong><span>Add allergens, sizes or a booking link on the back.</span><span class="tag" style="align-self:flex-start">Sample text</span></span></span></button>
+    </div>
+    <p class="try">hover the cards with a mouse; on a phone tap the flip cards (tap again to flip back).</p>
+  </div>
+</div></section>
+
+<!-- 6 -->
+<section class="feature" id="f6" aria-labelledby="t6"><div class="wrap">
+  <div class="f-head">
+    <div class="f-num" aria-hidden="true">6</div>
+    <h2 id="t6">Filterable menu (tabs)</h2>
+    <p class="cap">Visitors jump straight to the category they want. <strong>Suits:</strong> restaurants, cafés, bakeries, food trucks, bars, and service or price lists.</p>
+    <button class="pick" type="button" aria-pressed="false" data-pick="6">☆ Shortlist</button>
+  </div>
+  <div class="demo">
+    <p><span class="tag">Example data</span> Item names, descriptions and prices below are made up for the demo.</p>
+    <div class="tablist" role="tablist" aria-label="Menu categories">
+      <button class="tab" role="tab" id="tab-burgers" aria-controls="panel-burgers" aria-selected="true" type="button">Burgers</button>
+      <button class="tab" role="tab" id="tab-drinks" aria-controls="panel-drinks" aria-selected="false" tabindex="-1" type="button">Drinks</button>
+      <button class="tab" role="tab" id="tab-vegan" aria-controls="panel-vegan" aria-selected="false" tabindex="-1" type="button">Vegan</button>
+    </div>
+    <div class="tabpanel menu-grid" role="tabpanel" id="panel-burgers" aria-labelledby="tab-burgers" tabindex="0">
+      <article class="mi"><img src="images/thumbs/classic-s.jpg" width="96" height="96" alt="Cheeseburger" loading="lazy"><div><h4>Classic Cheese <span>$9.00</span></h4><p>Example: beef patty, American cheese, lettuce, sesame bun.</p><span class="tag">Example item</span></div></article>
+      <article class="mi"><img src="images/thumbs/sriracha-smash-s.jpg" width="96" height="96" alt="Double smash burger" loading="lazy"><div><h4>Double Smash <span>$12.00</span></h4><p>Example: two smashed patties, spicy sauce, pickles.</p><span class="tag">Example item</span></div></article>
+      <article class="mi"><img src="images/thumbs/bacon-avocado-s.jpg" width="96" height="96" alt="Avocado bacon cheeseburger" loading="lazy"><div><h4>Bacon Avocado <span>$13.50</span></h4><p>Example: bacon, avocado, tomato, shredded lettuce.</p><span class="tag">Example item</span></div></article>
+      <article class="mi"><img src="images/thumbs/hero-smash-s.jpg" width="96" height="96" alt="Smash burger with fries" loading="lazy"><div><h4>Burger &amp; Fries Combo <span>$14.00</span></h4><p>Example: any single burger with a side of fries.</p><span class="tag">Example item</span></div></article>
+    </div>
+    <div class="tabpanel menu-grid" role="tabpanel" id="panel-drinks" aria-labelledby="tab-drinks" tabindex="0" hidden>
+      <article class="mi"><img src="images/thumbs/shake-s.jpg" width="96" height="96" alt="Strawberry milkshake" loading="lazy"><div><h4>Strawberry Shake <span>$6.50</span></h4><p>Example: hand-spun with real strawberries.</p><span class="tag">Example item</span></div></article>
+      <article class="mi"><img src="images/thumbs/lemonade-s.jpg" width="96" height="96" alt="Glass of red lemonade" loading="lazy"><div><h4>Red Lemonade <span>$4.00</span></h4><p>Example: fresh-squeezed, free refills.</p><span class="tag">Example item</span></div></article>
+      <article class="mi"><img src="images/thumbs/cocktail-s.jpg" width="96" height="96" alt="Red cocktail with orange twist" loading="lazy"><div><h4>House Cocktail <span>$10.00</span></h4><p>Example: seasonal recipe, 21+ with ID.</p><span class="tag">Example item</span></div></article>
+    </div>
+    <div class="tabpanel menu-grid" role="tabpanel" id="panel-vegan" aria-labelledby="tab-vegan" tabindex="0" hidden>
+      <article class="mi"><img src="images/thumbs/veggie-s.jpg" width="96" height="96" alt="Plant-based cheeseburger" loading="lazy"><div><h4>Plant-Based Burger <span>$12.50</span></h4><p>Example: plant patty, vegan cheese, house sauce.</p><span class="tag">Example item</span></div></article>
+      <article class="mi"><img src="images/thumbs/fries-s.jpg" width="96" height="96" alt="Basket of french fries" loading="lazy"><div><h4>Crispy Fries <span>$4.50</span></h4><p>Example: sea salt, fried in dedicated oil.</p><span class="tag">Example item</span></div></article>
+      <article class="mi"><img src="images/thumbs/chiles-s.jpg" width="96" height="96" alt="Green chile peppers" loading="lazy"><div><h4>Roasted Green Chiles <span>$5.00</span></h4><p>Example: fire-roasted, served warm.</p><span class="tag">Example item</span></div></article>
+    </div>
+    <p class="try">click the tabs, or focus one and use ← → Home End on the keyboard.</p>
+  </div>
+</div></section>
+
+<!-- 7 -->
+<section class="feature" id="f7" aria-labelledby="t7"><div class="wrap">
+  <div class="f-head">
+    <div class="f-num" aria-hidden="true">7</div>
+    <h2 id="t7">Live quote calculator</h2>
+    <p class="cap">Visitors build an estimate and see the price update instantly. <strong>Suits:</strong> cleaners, movers, landscapers, HVAC, detailers, photographers and caterers.</p>
+    <button class="pick" type="button" aria-pressed="false" data-pick="7">☆ Shortlist</button>
+  </div>
+  <div class="demo">
+    <p><span class="tag">Example pricing</span> Sample home-cleaning rates for the demo. Not real prices.</p>
+    <form class="calc" id="calc" onsubmit="return false" aria-label="Example quote calculator">
+      <div>
+        <fieldset><legend>Service level</legend>
+          <label class="opt"><input type="radio" name="level" value="0.10" data-name="Standard clean" checked><span>Standard clean</span><span>$0.10 / sq ft</span></label>
+          <label class="opt"><input type="radio" name="level" value="0.18" data-name="Deep clean"><span>Deep clean</span><span>$0.18 / sq ft</span></label>
+          <label class="opt"><input type="radio" name="level" value="0.22" data-name="Move-out clean"><span>Move-out clean</span><span>$0.22 / sq ft</span></label>
+        </fieldset>
+        <fieldset><legend>Home size</legend>
+          <div class="range-row"><label for="sqft">Square feet</label><strong id="sqft-out">1,800 sq ft</strong></div>
+          <input type="range" id="sqft" min="500" max="5000" step="100" value="1800">
+        </fieldset>
+        <fieldset><legend>Add-ons</legend>
+          <label class="opt"><input type="checkbox" name="addon" value="35" data-name="Inside oven"><span>Inside oven</span><span>+$35</span></label>
+          <label class="opt"><input type="checkbox" name="addon" value="30" data-name="Inside fridge"><span>Inside fridge</span><span>+$30</span></label>
+          <label class="opt"><input type="checkbox" name="addon" value="60" data-name="Interior windows"><span>Interior windows</span><span>+$60</span></label>
+          <label class="opt"><input type="checkbox" name="addon" value="25" data-name="Pet hair treatment"><span>Pet hair treatment</span><span>+$25</span></label>
+        </fieldset>
+        <fieldset><legend><label for="freq">How often?</label></legend>
+          <select class="select" id="freq">
+            <option value="0" data-name="One-time">One-time</option>
+            <option value="0.10" data-name="Monthly">Monthly (10% off)</option>
+            <option value="0.15" data-name="Every 2 weeks">Every 2 weeks (15% off)</option>
+          </select>
+        </fieldset>
+        <label class="opt"><input type="checkbox" id="rush"><span>Same-day rush</span><span>+20%</span></label>
+      </div>
+      <aside class="quote" aria-label="Your estimate">
+        <span class="tag">Example estimate</span>
+        <div class="total" id="total" role="status" aria-live="polite" aria-atomic="true">$0</div>
+        <ul id="breakdown"></ul>
+        <button class="btn" type="button" id="quote-cta">Request this quote</button>
+      </aside>
+    </form>
+    <p class="try">drag the slider, switch the options and watch the total (and the line items) change instantly.</p>
+  </div>
+</div></section>
+
+<!-- 8 -->
+<section class="feature" id="f8" aria-labelledby="t8"><div class="wrap">
+  <div class="f-head">
+    <div class="f-num" aria-hidden="true">8</div>
+    <h2 id="t8">“Open now” badge with closing countdown</h2>
+    <p class="cap">Tells visitors right away whether you’re open, using your hours and Arizona time. <strong>Suits:</strong> restaurants, barbershops, retail, clinics and anyone with walk-in hours.</p>
+    <button class="pick" type="button" aria-pressed="false" data-pick="8">☆ Shortlist</button>
+  </div>
+  <div class="demo">
+    <div class="open-wrap">
+      <div>
+        <div class="badge closed" id="open-badge"><span class="dot" aria-hidden="true"></span><div><strong id="open-title">Checking…</strong><span class="sub" id="open-sub"></span></div></div>
+        <p class="sr-only" id="open-live" role="status" aria-live="polite"></p>
+        <p class="clock" style="margin-top:12px">Clock: <span id="clock-text">–</span></p>
+        <div class="sim">
+          <div class="full"><strong style="font-size:.9rem">Preview another time</strong> <span class="clock">(so you can see every state)</span></div>
+          <div><label for="sim-day">Day</label><select id="sim-day"><option value="live">Live (Phoenix)</option><option value="0">Sunday</option><option value="1">Monday</option><option value="2">Tuesday</option><option value="3">Wednesday</option><option value="4">Thursday</option><option value="5">Friday</option><option value="6">Saturday</option></select></div>
+          <div><label for="sim-time">Time</label><input type="time" id="sim-time" value="12:00" disabled></div>
+          <div class="full" style="display:flex;gap:8px;flex-wrap:wrap">
+            <button class="btn ghost small" type="button" data-sim="2,20:30">Tue 8:30 PM (closing soon)</button>
+            <button class="btn ghost small" type="button" data-sim="1,13:00">Mon 1:00 PM (closed day)</button>
+            <button class="btn ghost small" type="button" data-sim="live">Back to live</button>
+          </div>
+        </div>
+      </div>
+      <div>
+        <table class="hours" id="hours"><caption>Example hours <span class="tag">Example data</span> · America/Phoenix time</caption><tbody></tbody></table>
+      </div>
+    </div>
+    <p class="try">check the live badge, then pick "Tue 8:30 PM" to see the countdown, or "Monday" for a closed day.</p>
+  </div>
+</div></section>
+
+<!-- 9 -->
+<section class="feature" id="f9" aria-labelledby="t9"><div class="wrap">
+  <div class="f-head">
+    <div class="f-num" aria-hidden="true">9</div>
+    <h2 id="t9">Photo lightbox gallery</h2>
+    <p class="cap">Tap a photo to see it full-screen, then swipe through. <strong>Suits:</strong> photographers, contractors, salons, venues, restaurants and portfolios.</p>
+    <button class="pick" type="button" aria-pressed="false" data-pick="9">☆ Shortlist</button>
+  </div>
+  <div class="demo">
+    <div class="gallery" id="gallery">
+      <button type="button" data-credit="Wiki.cullin · CC BY-SA 4.0"><img src="images/thumbs/hero-smash-sq.jpg" data-full="images/hero-smash.jpg" width="480" height="480" alt="Double smash burger with fries on a plate" loading="lazy" decoding="async"></button>
+      <button type="button" data-credit="JIP · CC BY-SA 4.0"><img src="images/thumbs/sriracha-smash-sq.jpg" data-full="images/sriracha-smash.jpg" width="480" height="480" alt="Sriracha double smash burger with fries" loading="lazy" decoding="async"></button>
+      <button type="button" data-credit="Kyle T. Ramirez · Public domain"><img src="images/thumbs/bacon-avocado-sq.jpg" data-full="images/bacon-avocado.jpg" width="480" height="480" alt="Avocado bacon cheeseburger with a pineapple smoothie" loading="lazy" decoding="async"></button>
+      <button type="button" data-credit="Daderot · CC0"><img src="images/thumbs/steak-frites-sq.jpg" data-full="images/steak-frites.jpg" width="480" height="480" alt="Sliced steak with fries and frisée salad" loading="lazy" decoding="async"></button>
+      <button type="button" data-credit="Tony Webster · CC BY-SA 2.0"><img src="images/thumbs/fries-sq.jpg" data-full="images/fries.jpg" width="480" height="480" alt="Basket of truffle-oil french fries" loading="lazy" decoding="async"></button>
+      <button type="button" data-credit="Andy Li · CC0"><img src="images/thumbs/veggie-sq.jpg" data-full="images/veggie.jpg" width="480" height="480" alt="Plant-based cheeseburger on a plate" loading="lazy" decoding="async"></button>
+      <button type="button" data-credit="Shixart1985 · CC BY 2.0"><img src="images/thumbs/cocktail-sq.jpg" data-full="images/cocktail.jpg" width="480" height="480" alt="Red cocktail with an orange twist on a wooden bar" loading="lazy" decoding="async"></button>
+      <button type="button" data-credit="Renee Comet · Public domain"><img src="images/thumbs/shake-sq.jpg" data-full="images/shake.jpg" width="480" height="480" alt="Strawberry milkshake with a straw and strawberry" loading="lazy" decoding="async"></button>
+    </div>
+    <p class="try">tap any photo, then use the arrows, swipe left/right, or press ← → and Esc. Focus stays inside until you close it.</p>
+  </div>
+</div></section>
+
+<!-- 10 -->
+<section class="feature" id="f10" aria-labelledby="t10"><div class="wrap">
+  <div class="f-head">
+    <div class="f-num" aria-hidden="true">10</div>
+    <h2 id="t10">Auto-rotating reviews carousel</h2>
+    <p class="cap">Social proof that rotates on its own, with stars. <strong>Suits:</strong> any local service business with Google or Yelp reviews to show off.</p>
+    <button class="pick" type="button" aria-pressed="false" data-pick="10">☆ Shortlist</button>
+  </div>
+  <div class="demo">
+    <p style="text-align:center"><span class="tag">SAMPLE reviews – not real</span> Written for the demo. A real site would show your genuine customer reviews.</p>
+    <div class="carousel" id="carousel" role="region" aria-roledescription="carousel" aria-label="Sample customer reviews">
+      <div class="viewport" id="c-viewport">
+        <div class="track" id="c-track" aria-live="off">
+          <figure class="slide" role="group" aria-roledescription="slide" aria-label="1 of 4" style="margin:0"><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“SAMPLE: Fast, friendly and exactly what we hoped for. Would happily recommend.”</blockquote><cite>Sample Reviewer A · SAMPLE, not a real review</cite></figure>
+          <figure class="slide" role="group" aria-roledescription="slide" aria-label="2 of 4" style="margin:0"><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“SAMPLE: Great communication from start to finish. The final result looks fantastic.”</blockquote><cite>Sample Reviewer B · SAMPLE, not a real review</cite></figure>
+          <figure class="slide" role="group" aria-roledescription="slide" aria-label="3 of 4" style="margin:0"><div class="stars" role="img" aria-label="4 out of 5 stars">★★★★☆</div><blockquote>“SAMPLE: Solid work and fair pricing. Easy to book and showed up right on time.”</blockquote><cite>Sample Reviewer C · SAMPLE, not a real review</cite></figure>
+          <figure class="slide" role="group" aria-roledescription="slide" aria-label="4 of 4" style="margin:0"><div class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“SAMPLE: Clean, professional and a pleasure to deal with. Already booked again.”</blockquote><cite>Sample Reviewer D · SAMPLE, not a real review</cite></figure>
+        </div>
+      </div>
+      <div class="c-ctrl">
+        <button class="icon-btn" id="c-prev" type="button" aria-label="Previous review">←</button>
+        <div class="dots" id="c-dots"></div>
+        <button class="icon-btn" id="c-next" type="button" aria-label="Next review">→</button>
+        <button class="icon-btn" id="c-pp" type="button" aria-label="Pause automatic rotation">❚❚</button>
+      </div>
+      <p class="status-chip" id="c-status">Rotates every 5 seconds. Pauses on hover and focus.</p>
+    </div>
+    <p class="try">hover or focus the carousel to pause; use the dots and arrows; swipe on a phone.</p>
+  </div>
+</div></section>
+
+<!-- 11 -->
+<section class="feature" id="f11" aria-labelledby="t11"><div class="wrap">
+  <div class="f-head">
+    <div class="f-num" aria-hidden="true">11</div>
+    <h2 id="t11">Sticky mobile call / text / directions bar</h2>
+    <p class="cap">One-thumb buttons that stay at the bottom of a phone screen. <strong>Suits:</strong> HVAC, plumbers, barbers, restaurants, clinics and any business that wins customers by phone.</p>
+    <button class="pick" type="button" aria-pressed="false" data-pick="11">☆ Shortlist</button>
+  </div>
+  <div class="demo">
+    <div class="phone-stage">
+      <div>
+        <p><span class="tag">Placeholder numbers</span> (555) 010-0000 is a fake number. Replace it with the client's real line.</p>
+        <p class="only-mobile"><strong>You're on a phone:</strong> look at the bottom of your screen – the real bar is sticky right now.</p>
+        <p class="only-desktop"><strong>On desktop</strong> you see it inside the phone preview. Open this page on a phone (or narrow your window to 640px) to see the real sticky bar.</p>
+        <p>Bar buttons: <strong>Call</strong> opens the dialer, <strong>Text</strong> opens messages, <strong>Directions</strong> opens maps.</p>
+      </div>
+      <div class="phone" aria-label="Phone preview showing the sticky bar">
+        <div class="pimg"><img src="images/hero-smash.jpg" width="1200" height="789" alt="" loading="lazy"></div>
+        <div class="pbody"><strong>Sample Business</strong><div style="margin-top:10px;width:90%"></div><div style="width:70%"></div><div style="width:80%"></div><div style="width:60%"></div></div>
+        <div class="mbar">
+          <a href="tel:5550100000"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call</a>
+          <a href="sms:5550100000"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Text</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Phoenix%2C+AZ" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Directions</a>
+        </div>
+      </div>
+    </div>
+    <p class="try">on a phone: tap Call, Text and Directions in the bottom bar (placeholder number).</p>
+  </div>
+</div></section>
+
+<!-- 12 -->
+<section class="feature" id="f12" aria-labelledby="t12"><div class="wrap">
+  <div class="f-head">
+    <div class="f-num" aria-hidden="true">12</div>
+    <h2 id="t12">Booking / order buttons</h2>
+    <p class="cap">Prominent buttons that send visitors to your booking or ordering tool. <strong>Suits:</strong> barbers and salons (appointments), shops (online payments) and restaurants (delivery).</p>
+    <button class="pick" type="button" aria-pressed="false" data-pick="12">☆ Shortlist</button>
+  </div>
+  <div class="demo">
+    <p><span class="tag">Placeholder links</span> Generic styling inspired by popular tools. No official logos. Clicking shows a note instead of leaving the page.</p>
+    <div class="book-grid">
+      <div class="book"><h3>Appointment style (Booksy-like)</h3><p>For haircuts, nails, massage, detailing.</p><a class="bk bk-appt" href="#" data-demo-link="Booksy-style booking link"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span><b>Book now</b><span class="bk-sub">Pick a time</span></span></a></div>
+      <div class="book"><h3>Online order &amp; pay (Square-like)</h3><p>For shops, bakeries, cake orders, gift cards.</p><a class="bk bk-pay" href="#" data-demo-link="Square-style checkout link"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/></svg><span><b>Order &amp; pay online</b><span class="bk-sub">Pickup or shipping</span></span></a></div>
+      <div class="book"><h3>Delivery style (DoorDash-like)</h3><p>For restaurants with delivery partners.</p><a class="bk bk-del" href="#" data-demo-link="Delivery-app link"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M9 17h6l-3-8h-3M12 9h4l2 8"/></svg><span><b>Order delivery</b><span class="bk-sub">Arrives in about 30 min*</span></span></a></div>
+    </div>
+    <p class="note">*Example text. Real links go to the client's own booking or ordering page.</p>
+    <p class="try">click each button – you'll see a "demo link" note and stay on the page.</p>
+  </div>
+</div></section>
+
+<!-- 13 -->
+<section class="feature" id="f13" aria-labelledby="t13"><div class="wrap">
+  <div class="f-head">
+    <div class="f-num" aria-hidden="true">13</div>
+    <h2 id="t13">Instagram-style feed grid</h2>
+    <p class="cap">Show off your social posts right on the website. <strong>Suits:</strong> restaurants, bakeries, barbers, salons, boutiques and anyone who posts often.</p>
+    <button class="pick" type="button" aria-pressed="false" data-pick="13">☆ Shortlist</button>
+  </div>
+  <div class="demo">
+    <div class="ig">
+      <div class="ig-head"><div class="ig-av" aria-hidden="true">SB</div><div><strong>@sample_business <span class="tag">Mock</span></strong><div class="ig-stats"><span>9 mock posts</span><span>Not a real account</span></div></div></div>
+      <div class="ig-grid" id="ig-grid">
+        <div class="ig-tile" tabindex="0" role="group" aria-label="Mock post 1"><span class="mock">MOCK</span><img src="images/thumbs/classic-sq.jpg" width="480" height="480" alt="Mock post: cheeseburger" loading="lazy" decoding="async"><div class="ig-ov"><button class="like" type="button" aria-pressed="false" data-likes="248"><span aria-hidden="true">♥</span> <span class="n">248</span></button><span class="ig-cmt">12 comments (mock)</span></div></div>
+        <div class="ig-tile" tabindex="0" role="group" aria-label="Mock post 2"><span class="mock">MOCK</span><img src="images/thumbs/fries-sq.jpg" width="480" height="480" alt="Mock post: basket of fries" loading="lazy" decoding="async"><div class="ig-ov"><button class="like" type="button" aria-pressed="false" data-likes="131"><span aria-hidden="true">♥</span> <span class="n">131</span></button><span class="ig-cmt">4 comments (mock)</span></div></div>
+        <div class="ig-tile" tabindex="0" role="group" aria-label="Mock post 3"><span class="mock">MOCK</span><img src="images/thumbs/lemonade-sq.jpg" width="480" height="480" alt="Mock post: red lemonade" loading="lazy" decoding="async"><div class="ig-ov"><button class="like" type="button" aria-pressed="false" data-likes="97"><span aria-hidden="true">♥</span> <span class="n">97</span></button><span class="ig-cmt">3 comments (mock)</span></div></div>
+        <div class="ig-tile" tabindex="0" role="group" aria-label="Mock post 4"><span class="mock">MOCK</span><img src="images/thumbs/sriracha-smash-sq.jpg" width="480" height="480" alt="Mock post: smash burger" loading="lazy" decoding="async"><div class="ig-ov"><button class="like" type="button" aria-pressed="false" data-likes="412"><span aria-hidden="true">♥</span> <span class="n">412</span></button><span class="ig-cmt">28 comments (mock)</span></div></div>
+        <div class="ig-tile" tabindex="0" role="group" aria-label="Mock post 5"><span class="mock">MOCK</span><img src="images/thumbs/chiles-sq.jpg" width="480" height="480" alt="Mock post: green chiles" loading="lazy" decoding="async"><div class="ig-ov"><button class="like" type="button" aria-pressed="false" data-likes="76"><span aria-hidden="true">♥</span> <span class="n">76</span></button><span class="ig-cmt">2 comments (mock)</span></div></div>
+        <div class="ig-tile" tabindex="0" role="group" aria-label="Mock post 6"><span class="mock">MOCK</span><img src="images/thumbs/shake-sq.jpg" width="480" height="480" alt="Mock post: strawberry shake" loading="lazy" decoding="async"><div class="ig-ov"><button class="like" type="button" aria-pressed="false" data-likes="189"><span aria-hidden="true">♥</span> <span class="n">189</span></button><span class="ig-cmt">9 comments (mock)</span></div></div>
+        <div class="ig-tile" tabindex="0" role="group" aria-label="Mock post 7"><span class="mock">MOCK</span><img src="images/thumbs/veggie-sq.jpg" width="480" height="480" alt="Mock post: plant-based burger" loading="lazy" decoding="async"><div class="ig-ov"><button class="like" type="button" aria-pressed="false" data-likes="154"><span aria-hidden="true">♥</span> <span class="n">154</span></button><span class="ig-cmt">7 comments (mock)</span></div></div>
+        <div class="ig-tile" tabindex="0" role="group" aria-label="Mock post 8"><span class="mock">MOCK</span><img src="images/thumbs/bacon-avocado-sq.jpg" width="480" height="480" alt="Mock post: avocado bacon burger" loading="lazy" decoding="async"><div class="ig-ov"><button class="like" type="button" aria-pressed="false" data-likes="301"><span aria-hidden="true">♥</span> <span class="n">301</span></button><span class="ig-cmt">15 comments (mock)</span></div></div>
+        <div class="ig-tile" tabindex="0" role="group" aria-label="Mock post 9"><span class="mock">MOCK</span><img src="images/thumbs/cocktail-sq.jpg" width="480" height="480" alt="Mock post: red cocktail" loading="lazy" decoding="async"><div class="ig-ov"><button class="like" type="button" aria-pressed="false" data-likes="222"><span aria-hidden="true">♥</span> <span class="n">222</span></button><span class="ig-cmt">11 comments (mock)</span></div></div>
+      </div>
+    </div>
+    <p class="note">Mock posts and numbers for illustration. A real build can pull the client's actual posts.</p>
+    <p class="try">hover (or tap on a phone) a tile to reveal likes; tap the heart to like.</p>
+  </div>
+</div></section>
+
+<!-- 14 -->
+<section class="feature" id="f14" aria-labelledby="t14"><div class="wrap">
+  <div class="f-head">
+    <div class="f-num" aria-hidden="true">14</div>
+    <h2 id="t14">Dark mode toggle + brand font pairings</h2>
+    <p class="cap">A light/dark switch that remembers the visitor's choice, plus custom fonts that match the brand. <strong>Suits:</strong> bars, gyms, photographers, tech-savvy and design-led brands; font styling suits everyone.</p>
+    <button class="pick" type="button" aria-pressed="false" data-pick="14">☆ Shortlist</button>
+  </div>
+  <div class="demo">
+    <div class="theme-grid">
+      <div>
+        <h3 style="font-size:1.1rem">Color mode</h3>
+        <div class="seg" role="group" aria-label="Color mode">
+          <button type="button" data-mode="system" aria-pressed="true">Auto (device)</button>
+          <button type="button" data-mode="light" aria-pressed="false">Light</button>
+          <button type="button" data-mode="dark" aria-pressed="false">Dark</button>
+        </div>
+        <p class="clock" id="mode-status">Following your device setting.</p>
+        <h3 style="font-size:1.1rem;margin-top:22px">Font pairing</h3>
+        <div class="pairs" role="group" aria-label="Font pairing">
+          <button class="pair" type="button" data-pair="editorial" aria-pressed="true"><b style="font-family:'Playfair Display',serif">Editorial</b><small>Playfair Display + Inter</small></button>
+          <button class="pair" type="button" data-pair="bold" aria-pressed="false"><b style="font-family:'Oswald',sans-serif;letter-spacing:.04em;text-transform:uppercase">Bold diner</b><small>Oswald + Lora</small></button>
+          <button class="pair" type="button" data-pair="modern" aria-pressed="false"><b style="font-family:'Space Grotesk',sans-serif">Modern</b><small>Space Grotesk + DM Sans</small></button>
+        </div>
+        <label class="chk"><input type="checkbox" id="font-all"> Apply to the whole page</label>
+      </div>
+      <div class="brand-sample" id="brand-sample">
+        <span class="tag">Sample brand</span>
+        <h3 style="margin-top:12px">Sample Brand Co.</h3>
+        <p>Fresh, fast and local. This text switches fonts live so you can feel the brand personality.</p>
+        <a class="btn" href="#f14" data-demo-link>Visit us today</a>
+      </div>
+    </div>
+    <p class="try">flip the mode (your choice is remembered after reload), then try each font pairing.</p>
+  </div>
+</div></section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>About this demo &amp; media credits</h2>
+    <p>Feature Lab – demo by Kyle Agee. Not a client site; nothing here is a real business, review, price or hours. All media is local and free-licensed, credited below (also in <code>README.md</code>). Photos were resized/compressed; the "before" in feature 4 is a CSS-filtered copy of the same photo.</p>
+    <details>
+      <summary>Show media credits</summary>
+      <ul class="credits">
+        <li><strong>Video:</strong> "Baking cookies" by Robert Cole, CC0 (public domain; originally from Pexels). Trimmed to 8 s, silent, re-encoded. <a href="https://commons.wikimedia.org/wiki/File:Baking_cookies.ogv" target="_blank" rel="noopener">Source</a></li>
+        <li><strong>hero-smash.jpg:</strong> Wiki.cullin, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Double_Smash_Burger_with_Fries.jpg" target="_blank" rel="noopener">Source</a></li>
+        <li><strong>sriracha-smash.jpg:</strong> JIP, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Sriracha_Double_Smash_Burger.jpg" target="_blank" rel="noopener">Source</a></li>
+        <li><strong>bacon-avocado.jpg:</strong> Kyle T. Ramirez, public domain. <a href="https://commons.wikimedia.org/wiki/File:Avocado_bacon_cheeseburger_and_pineapple_smoothie.jpg" target="_blank" rel="noopener">Source</a></li>
+        <li><strong>classic.jpg:</strong> Renee Comet, public domain. <a href="https://commons.wikimedia.org/wiki/File:Cheeseburger.jpg" target="_blank" rel="noopener">Source</a></li>
+        <li><strong>steak-frites.jpg:</strong> Daderot, CC0. <a href="https://commons.wikimedia.org/wiki/File:Steak_frites_-_San_Francisco,_CA.jpg" target="_blank" rel="noopener">Source</a></li>
+        <li><strong>chiles.jpg:</strong> Eric Polk, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Anaheim_peppers.jpg" target="_blank" rel="noopener">Source</a></li>
+        <li><strong>fries.jpg:</strong> Tony Webster, CC BY-SA 2.0. <a href="https://commons.wikimedia.org/wiki/File:Truffle_oil_french_fries_(33024792848).jpg" target="_blank" rel="noopener">Source</a></li>
+        <li><strong>veggie.jpg:</strong> Andy Li, CC0. <a href="https://commons.wikimedia.org/wiki/File:Plant-based_Cheeseburger_-_Depot_Cinema_and_Restaurant_2025-03-06.jpg" target="_blank" rel="noopener">Source</a></li>
+        <li><strong>shake.jpg:</strong> Renee Comet, public domain. <a href="https://commons.wikimedia.org/wiki/File:Strawberry_milk_shake.jpg" target="_blank" rel="noopener">Source</a></li>
+        <li><strong>lemonade.jpg:</strong> Smirkybec, CC BY 4.0. <a href="https://commons.wikimedia.org/wiki/File:Glass_of_red_lemonade_01.jpg" target="_blank" rel="noopener">Source</a></li>
+        <li><strong>cocktail.jpg:</strong> Shixart1985, CC BY 2.0. <a href="https://commons.wikimedia.org/wiki/File:Elegant_cocktail_garnished_with_citrus_twist_presented_in_a_stylish_glass_on_a_wooden_bar.jpg" target="_blank" rel="noopener">Source</a></li>
+        <li><strong>phoenix-skyline.jpg:</strong> "Phoenix Skyline, March 2014" by Z Glyph, CC BY 3.0. <a href="https://commons.wikimedia.org/wiki/File:Phoenix_Skyline,_March_2014_-_panoramio.jpg" target="_blank" rel="noopener">Source</a></li>
+        <li><strong>Fonts</strong> (SIL Open Font License 1.1, self-hosted): Playfair Display, Inter, Oswald, Lora, Space Grotesk, DM Sans. <a href="https://fonts.google.com/" target="_blank" rel="noopener">Google Fonts</a></li>
+      </ul>
+    </details>
+  </div>
+</footer>
+
+<!-- feature 11: real sticky bar, phone widths only -->
+<div class="mbar mbar-live" id="mbar" role="navigation" aria-label="Quick contact (placeholder number)">
+  <a href="tel:5550100000"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>Call</a>
+  <a href="sms:5550100000"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Text</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Phoenix%2C+AZ" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11a7 7 0 0 0-14 0c0 4.8 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Directions</a>
+</div>
+
+<!-- feature 9: lightbox -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" aria-hidden="true">
+  <div class="lb-top"><span id="lb-count" aria-live="polite">1 / 8</span><button class="lb-btn" id="lb-close" type="button" aria-label="Close photo viewer">✕</button></div>
+  <div class="lb-stage" id="lb-stage">
+    <button class="lb-btn lb-prev" id="lb-prev" type="button" aria-label="Previous photo">‹</button>
+    <img id="lb-img" src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" draggable="false">
+    <button class="lb-btn lb-next" id="lb-next" type="button" aria-label="Next photo">›</button>
+  </div>
+  <p class="lb-cap" id="lb-cap"></p>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/lab.js"></script>
+</body>
+</html>
