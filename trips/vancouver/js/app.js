@@ -106,6 +106,7 @@
   /* ---------- vibe tabs ---------- */
   var vibeTabs = (function () {
     var tablist = $('#vibe-tabs');
+    if (!tablist) return { selectByName: function () {} };
     var tabs = $$('[role="tab"]', tablist);
     function select(i, focus) {
       tabs.forEach(function (t, j) {
