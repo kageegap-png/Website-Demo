@@ -1,4 +1,4 @@
-/* Vancouver trip pitch by Kyle Agee. Vanilla JS, no dependencies, no network requests. */
+/* Vancouver v2 – inspiration showcase by Kyle Agee. Vanilla JS, no dependencies, no network requests. */
 (function () {
   'use strict';
   var $ = function (s, r) { return (r || document).querySelector(s); };
@@ -33,9 +33,21 @@
     label();
   })();
 
+  /* ---------- header: transparent over hero, solid after ---------- */
+  (function () {
+    var bar = $('#topbar'), hero = $('.hero');
+    function update() {
+      var limit = hero ? hero.offsetHeight - bar.offsetHeight - 10 : 40;
+      bar.classList.toggle('solid', window.scrollY > limit);
+    }
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
+  })();
+
   /* ---------- scroll reveal ---------- */
   (function () {
-    var els = $$('.reveal');
+    var els = $$('.reveal, .reveal-zoom');
     if (!('IntersectionObserver' in window) || reduced()) { els.forEach(function (el) { el.classList.add('in'); }); return; }
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
@@ -45,19 +57,18 @@
 
   /* ---------- parallax (transform only; off for reduced motion) ---------- */
   (function () {
-    var pairs = [[$('#hero-media'), $('.hero')], [$('#vote-bg'), $('#vote')]];
+    var layers = $$('[data-parallax]');
     var ticking = false;
     function update() {
       ticking = false;
-      if (reduced()) { pairs.forEach(function (p) { if (p[0]) p[0].style.transform = ''; }); return; }
-      pairs.forEach(function (p) {
-        var layer = p[0], host = p[1];
-        if (!layer || !host) return;
+      layers.forEach(function (layer) {
+        if (reduced()) { layer.style.transform = ''; return; }
+        var host = layer.parentElement;
         var r = host.getBoundingClientRect();
         if (r.bottom < 0 || r.top > window.innerHeight) return;
-        var progress = (window.innerHeight - r.top) / (window.innerHeight + r.height);
-        var shift = (progress - 0.5) * r.height * 0.12;
-        layer.style.transform = 'translate3d(0,' + shift.toFixed(1) + 'px,0)';
+        var speed = parseFloat(layer.getAttribute('data-parallax')) || 0.12;
+        var center = r.top + r.height / 2 - window.innerHeight / 2;
+        layer.style.transform = 'translate3d(0,' + (-center * speed).toFixed(1) + 'px,0)';
       });
     }
     function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(update); } }
@@ -84,13 +95,17 @@
     Object.keys(map).forEach(function (id) { io.observe(document.getElementById(id)); });
   })();
 
-  /* ---------- flip cards: tap toggles (hover + focus-visible handled in CSS) ---------- */
+  /* ---------- flip cards: tap toggles, aria-pressed tracks state ---------- */
   $$('.flip').forEach(function (card) {
-    card.addEventListener('click', function () { var on = card.classList.toggle('on'); card.setAttribute('aria-pressed', on ? 'true' : 'false'); });
+    card.addEventListener('click', function () {
+      var on = card.classList.toggle('on');
+      card.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
   });
 
-  /* ---------- generic tabs helper ---------- */
-  function setupTabs(tablist, onChange) {
+  /* ---------- vibe tabs ---------- */
+  var vibeTabs = (function () {
+    var tablist = $('#vibe-tabs');
     var tabs = $$('[role="tab"]', tablist);
     function select(i, focus) {
       tabs.forEach(function (t, j) {
@@ -98,10 +113,12 @@
         t.setAttribute('aria-selected', on ? 'true' : 'false');
         t.tabIndex = on ? 0 : -1;
         var p = document.getElementById(t.getAttribute('aria-controls'));
-        if (p) p.hidden = !on;
+        if (p) {
+          p.hidden = !on;
+          if (on) $$('.reveal', p).forEach(function (el) { el.classList.add('in'); });
+        }
       });
       if (focus) tabs[i].focus();
-      if (onChange) onChange(i);
     }
     tabs.forEach(function (t, i) {
       t.addEventListener('click', function () { select(i, false); });
@@ -114,57 +131,35 @@
         if (n !== null) { e.preventDefault(); select(n, true); }
       });
     });
-    return { select: select, tabs: tabs };
-  }
-  setupTabs($('#day-tabs'));
-
-  /* ---------- hike filters ---------- */
-  (function () {
-    var btns = $$('#hike-filters button'), cards = $$('#hike-grid .hike'), count = $('#hike-count');
-    btns.forEach(function (b) {
-      b.addEventListener('click', function () {
-        var f = b.getAttribute('data-filter'), shown = 0;
-        btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-        cards.forEach(function (c) {
-          var stretch = c.getAttribute('data-stretch') === 'true';
-          var show = f === 'all' || (f === 'stretch' ? stretch : (!stretch && c.getAttribute('data-level') === f));
-          c.hidden = !show;
-          if (show) { shown++; c.classList.add('in'); }
-        });
-        count.textContent = 'Showing ' + shown + (shown === 1 ? ' hike' : ' hikes');
-      });
-    });
+    return {
+      selectByName: function (name) {
+        var i = tabs.findIndex(function (t) { return t.id === 'tab-' + name; });
+        if (i > -1) select(i, false);
+      }
+    };
   })();
+  $$('[data-goto]').forEach(function (a) {
+    a.addEventListener('click', function () { vibeTabs.selectByName(a.getAttribute('data-goto')); });
+  });
 
-  /* ---------- gallery filters + lightbox ---------- */
+  /* ---------- lightbox gallery ---------- */
   (function () {
-    var fbtns = $$('#gal-filters button'), items = $$('#gallery .g-item');
-    fbtns.forEach(function (b) {
-      b.addEventListener('click', function () {
-        var f = b.getAttribute('data-gal');
-        fbtns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-        items.forEach(function (it) { it.hidden = !(f === 'all' || it.getAttribute('data-cat') === f); });
-      });
-    });
-
+    var items = $$('#gallery-grid .g-item');
     var lb = $('#lb'), img = $('#lb-img'), cap = $('#lb-cap'), cnt = $('#lb-count');
-    var list = [], idx = 0, lastFocus = null;
-    function visible() { return items.filter(function (it) { return !it.hidden; }); }
+    var idx = 0, lastFocus = null;
     function show(i) {
-      idx = (i + list.length) % list.length;
-      var it = list[idx];
+      idx = (i + items.length) % items.length;
+      var it = items[idx];
       img.src = it.getAttribute('data-full');
       img.alt = $('img', it).alt;
       cap.textContent = it.getAttribute('data-caption');
-      cnt.textContent = (idx + 1) + ' / ' + list.length;
+      cnt.textContent = (idx + 1) + ' / ' + items.length;
     }
     function open(it) {
-      list = visible();
       lastFocus = it;
-      show(list.indexOf(it));
+      show(items.indexOf(it));
       lb.hidden = false;
       requestAnimationFrame(function () { lb.classList.add('open'); });
-      document.body.style.overflow = '';
       $('#lb-close').focus();
     }
     function close() {
@@ -199,88 +194,7 @@
     });
   })();
 
-  /* ---------- cost calculator ---------- */
-  (function () {
-    var FX = 1.4339; // CAD per 1 USD, Bank of Canada, Dec 24, 2026
-    var AIRBNB_FEES = 200;
-    var TRANSIT_CAD = 11.60 + 5.10 + 3.50 * 6;
-    var people = 5, lodging = 'airbnb';
-    var nights = $('#nights'), flight = $('#flight'), food = $('#food'), buffer = $('#buffer');
-    var airbnbRate = $('#airbnb-rate'), hotelRate = $('#hotel-rate');
-    var acts = $$('[data-act]');
-    var fmt = function (n) { return '$' + Math.round(n).toLocaleString('en-US'); };
-
-    function calc() {
-      var n = parseInt(nights.value, 10) || 3;
-      var fl = Math.max(0, parseFloat(flight.value) || 0);
-      var foodDay = parseFloat(food.value) || 0;
-      $('#food-out').textContent = foodDay;
-      var rooms = Math.ceil(people / 2);
-      var airNight = Math.max(0, parseFloat(airbnbRate.value) || 0);
-      var hotelNight = Math.max(0, parseFloat(hotelRate.value) || 0);
-      var lodgeCAD = lodging === 'airbnb' ? airNight * n + AIRBNB_FEES : hotelNight * rooms * n;
-      var actCAD = acts.reduce(function (s, c) { return s + (c.checked ? parseFloat(c.getAttribute('data-act')) : 0); }, 0);
-      var days = n + 1;
-      var rows = [
-        ['Flights PHX ↔ YVR', fl, 'c-flight'],
-        ['Lodging (' + (lodging === 'airbnb' ? 'Airbnb, whole place' : rooms + ' hotel room' + (rooms > 1 ? 's' : '')) + ', ' + n + ' nights)', (lodgeCAD / FX) / people, 'c-lodge'],
-        ['Transit', TRANSIT_CAD / FX, 'c-transit'],
-        ['Activities', actCAD / FX, 'c-act'],
-        ['Food (' + days + ' days)', (foodDay * days) / FX, 'c-food']
-      ];
-      var sub = rows.reduce(function (s, r) { return s + r[1]; }, 0);
-      if (buffer.checked) rows.push(['Buffer (10%)', sub * 0.10, 'c-buf']);
-      var total = rows.reduce(function (s, r) { return s + r[1]; }, 0);
-      $('#out-pp').textContent = fmt(total);
-      $('#out-group').textContent = fmt(total * people);
-      $('#out-group-lbl').textContent = 'Group of ' + people;
-      $('#people-out').textContent = people;
-      $('#out-rows').innerHTML = rows.map(function (r) {
-        return '<tr><th scope="row">' + r[0] + '</th><td class="num">' + fmt(r[1]) + '</td><td class="num">' + fmt(r[1] * people) + '</td></tr>';
-      }).join('') + '<tr><th scope="row"><strong>Total</strong></th><td class="num"><strong>' + fmt(total) + '</strong></td><td class="num"><strong>' + fmt(total * people) + '</strong></td></tr>';
-      $('#out-bar').innerHTML = rows.map(function (r) { return '<i class="' + r[2] + '" style="width:' + (total ? (r[1] / total * 100).toFixed(2) : 0) + '%"></i>'; }).join('');
-      $('#out-note').textContent = 'Estimates in USD at 1 USD = ' + FX + ' CAD. Lodging total C$' + Math.round(lodgeCAD).toLocaleString('en-US') + ' split ' + people + ' ways. Hotel assumes 2 people per room. Food counted for nights + 1 days.';
-    }
-    $('#people-minus').addEventListener('click', function () { people = Math.max(1, people - 1); calc(); });
-    $('#people-plus').addEventListener('click', function () { people = Math.min(12, people + 1); calc(); });
-    $$('[data-lodging]').forEach(function (b) {
-      b.addEventListener('click', function () {
-        lodging = b.getAttribute('data-lodging');
-        $$('[data-lodging]').forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
-        calc();
-      });
-    });
-    [[airbnbRate, 'airbnb'], [hotelRate, 'hotel']].forEach(function (pair) {
-      pair[0].addEventListener('input', function () {
-        lodging = pair[1];
-        $$('[data-lodging]').forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-lodging') === lodging ? 'true' : 'false'); });
-      });
-    });
-    [nights, airbnbRate, hotelRate, flight, food, buffer].concat(acts).forEach(function (el) { el.addEventListener('input', calc); el.addEventListener('change', calc); });
-    $('#calc').addEventListener('submit', function (e) { e.preventDefault(); });
-    $('#calc-reset').addEventListener('click', function () {
-      people = 5; lodging = 'airbnb'; nights.value = '3'; airbnbRate.value = '400'; hotelRate.value = '400'; flight.value = '450'; food.value = '85'; buffer.checked = true;
-      acts.forEach(function (c, i) { c.checked = i < 3; });
-      $$('[data-lodging]').forEach(function (x) { x.setAttribute('aria-pressed', x.getAttribute('data-lodging') === 'airbnb' ? 'true' : 'false'); });
-      calc();
-    });
-    calc();
-  })();
-
-  /* ---------- packing checklist (in-memory only) ---------- */
-  (function () {
-    var boxes = $$('.cl input[type="checkbox"]'), status = $('#cl-status'), bar = $('#cl-bar');
-    function update() {
-      var done = boxes.filter(function (b) { return b.checked; }).length;
-      status.textContent = done + ' of ' + boxes.length + ' checked';
-      bar.style.width = (boxes.length ? done / boxes.length * 100 : 0) + '%';
-    }
-    boxes.forEach(function (b) { b.addEventListener('change', update); });
-    $('#cl-reset').addEventListener('click', function () { boxes.forEach(function (b) { b.checked = false; }); update(); });
-    update();
-  })();
-
-  /* ---------- vote ---------- */
+  /* ---------- vote (local only) ---------- */
   (function () {
     var btn = $('#vote-yes'), conf = $('#vote-confirm'), tally = $('#vote-tally'), votes = 0;
     btn.addEventListener('click', function () {
@@ -299,7 +213,7 @@
       c.hidden = false;
       var colors = ['#f0b95a', '#4fd1b5', '#ffffff', '#ef6c4d', '#0f6b5c'];
       var parts = [];
-      for (var i = 0; i < 120; i++) parts.push({ x: window.innerWidth / 2 + (Math.random() - 0.5) * 200, y: window.innerHeight * 0.7, vx: (Math.random() - 0.5) * 12, vy: -Math.random() * 14 - 4, s: 5 + Math.random() * 6, r: Math.random() * Math.PI, vr: (Math.random() - 0.5) * 0.3, c: colors[i % colors.length] });
+      for (var i = 0; i < 130; i++) parts.push({ x: window.innerWidth / 2 + (Math.random() - 0.5) * 200, y: window.innerHeight * 0.7, vx: (Math.random() - 0.5) * 12, vy: -Math.random() * 14 - 4, s: 5 + Math.random() * 6, r: Math.random() * Math.PI, vr: (Math.random() - 0.5) * 0.3, c: colors[i % colors.length] });
       var start = performance.now();
       function frame(t) {
         var el = t - start;
