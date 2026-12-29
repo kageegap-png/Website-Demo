@@ -7,6 +7,18 @@ A personal, single-page static site to help Kyle's friends vote for a Vancouver,
 - Files: `index.html`, `css/style.css`, `js/theme.js` (theme bootstrap), `js/app.js`, `images/` (WebP, with `-sm` versions for cards and mobile), `fonts/`, `favicon.svg`, `screenshot-full-desktop.png` (1440 px), `screenshot-full-mobile.png` (390 px).
 - Site files are about 4.3 MB, mostly images. The large image versions load only when a gallery photo is opened in the lightbox; everything below the fold is lazy-loaded.
 
+## v3 changes
+- Premium travel-magazine look: Playfair Display (already stored locally, SIL OFL 1.1) is now the display font for all headings, paired with DM Sans for body text and labels. Larger editorial headings, outlined section numbers (01–07), inline SVG icons for every section, category tag and tip, and small mountain-line dividers.
+- 16 new photos from Wikimedia Commons, stored locally as optimized WebP (full size up to 1600 px plus `-sm` copies up to 800 px), lazy-loaded below the fold. See the image credits.
+- New savings note right under the hero: everyone should plan to save about $1,500–$2,000 each to be comfortable and have fun.
+- New illustrated map, "Vancouver at a glance", placed after the intro and before Day trips. It is a hand-drawn inline SVG (no map tiles, API keys or trackers), labeled as not to scale, with numbered pins for Stanley Park, Downtown, Gastown, Granville Island, Capilano and Grouse Mountain, arrows for the Sea-to-Sky Highway to Whistler and the Tsawwassen ferry to Victoria, and a "Deep Cove → east" note. It has a title and description for screen readers and a matching numbered legend, and scales to the screen width.
+- Sections reorganized, in order: hero, savings note, intro, map, Day trips, Nightlife, Water & coast, Food, Hikes, Trains & getting around (with the Rocky Mountaineer "someday" band), City life, Gallery, Good to know, Sources, Vote.
+- The vibe tabs from v2 were replaced by these sections. The hike cards still flip. `js/app.js` skips the tab code when there are no tabs.
+- The gallery gained 8 of the new photos (24 photos total) and still opens in the lightbox.
+- Mobile bottom bar links: Map / Day trips / Vote. Header nav: Map, Day trips, Nightlife, Water, Food, Hikes, Trains, City life.
+- The v2 QA fixes in `css/style.css` are kept (hero side padding, `.face.b` relative, scroll cue hidden under 899 px, `.approx` contrast). v3 styles are appended after them.
+- The v2 site is backed up at `../vancouver-trip-v2-backup/`.
+
 ## v2 changes
 - Removed the assumptions box, the cost section and the interactive trip calculator.
 - Tone is now an inspiration showcase. Timing is mentioned lightly as "a Friday to Monday long weekend".
@@ -18,22 +30,23 @@ A personal, single-page static site to help Kyle's friends vote for a Vancouver,
 - Bigger full-viewport cinematic photo hero (no video), parallax photo bands, scroll reveals, flip cards, lightbox gallery, dark mode, and a sticky mobile bar (Vibes / Day trips / Vote).
 - Reused the v1 images, fonts, CSS and JS. No new images were added. The v1 site is kept at `../vancouver-trip-v1-backup/`.
 
-## Sections (top to bottom)
-1. **Hero.** Full-viewport photo, "Imagine us in Vancouver.", Friday to Monday long weekend, Explore the vibes / Vote Vancouver.
-2. **Intro.** A big-trip feeling, close enough for a long weekend, plus vibe chips.
-3. **Vibes (#vibes).** Tabs for Adventure, Views, Food and City nights. Cards flip on hover, tap or keyboard focus. Arrow keys move between tabs.
-4. **Imagine us here band.** Full-bleed parallax photo.
-5. **What a weekend could look like (#weekend).** Sampler ideas for arrival and wander, chase the views, and go full adventure, plus one last taste. Ideas, not a plan.
-6. **Day trips (#daytrips).** Go a little further: Whistler, Victoria and nearby.
-7. **Someday band.** The Rocky Mountaineer dream, for a future longer trip.
-8. **Gallery (#gallery).** "Picture it", lightbox with arrows, keyboard, swipe, Esc, and focus trap/return.
-9. **Good to know (#goodtoknow).** Tiny tips, including bringing a passport for air travel.
-10. **Sources (#sources).** Links to the sources used.
-11. **Vote (#vote).** "I'm in for Vancouver" with a local confirmation and confetti, plus a "Text Kyle my vote" `sms:` link. No form, nothing collected.
-
-Also: sticky header, dark mode toggle (saved in localStorage, follows the device setting by default), scroll reveals, sticky mobile bottom bar (Vibes / Day trips / Vote, hides over the vote section).
-
-No video. Parallax and animations turn off with `prefers-reduced-motion`.
+## Sections (top to bottom, v3)
+1. **Hero.** Full-viewport photo, "Imagine us in Vancouver.", Friday to Monday long weekend, Start exploring / Vote Vancouver.
+2. **Savings note (#savings).** Save about $1,500–$2,000 each.
+3. **Intro.** A big-trip feeling, close enough for a long weekend, with jump links to each section.
+4. **Map (#map).** Vancouver at a glance, illustrated SVG map plus legend.
+5. **Day trips (#daytrips).** Whistler feature, Victoria by ferry, Seattle by train, Deep Cove.
+6. **Nightlife (#nightlife).** Dark photo-backed section: Gastown after dark, Granville Island at night, False Creek evenings, Downtown nights, plus a beach-evenings note.
+7. **Water & coast (#water).** Stanley Park seawall by bike, kayaking at Deep Cove and on False Creek, False Creek ferries, Kitsilano Beach, English Bay, Spanish Banks, and a whale watching note.
+8. **Food (#food).** Granville Island Public Market, Lee's Donuts, sushi and street food, Chinatown classics.
+9. **Hikes (#hikes).** Flip cards: Grouse Grind, Lynn Canyon, Stawamus Chief, Quarry Rock; plus Garibaldi Lake and Joffre Lakes as "if we had more time".
+10. **Trains & getting around (#trains).** Canada Line from YVR, SkyTrain, Sea-to-Sky shuttles and the Sea to Sky Gondola, Amtrak Cascades to Seattle, and a note that the Rocky Mountaineer Whistler route ("Rainforest to Gold Rush") is not operating for the 2027 season.
+11. **Someday band.** The Rocky Mountaineer dream, for a future longer trip.
+12. **City life (#city).** Photo mosaic: Canada Place, Gastown steam clock, Capilano Suspension Bridge, Granville Island, Chinatown Millennium Gate, Stanley Park seawall; plus photo-spot notes.
+13. **Gallery (#gallery).** 24 photos in a lightbox with arrows, keyboard, swipe, Esc, and focus trap/return.
+14. **Good to know (#goodtoknow).** Tiny tips, including bringing a passport for air travel.
+15. **Sources (#sources).**
+16. **Vote (#vote).** Local confirmation with confetti, plus a "Text Kyle my vote" `sms:` link with no number. Nothing collected.
 
 ## Prices
 Any prices on the page are rough "about" hints in CAD or USD, labeled approximate. The cost breakdown and calculator from v1 were removed.
@@ -98,9 +111,28 @@ All photos are from Wikimedia Commons, stored locally, resized and converted to 
 | images/english-bay.webp, images/english-bay-sm.webp | Vancouver (BC, Canada), English Bay Beach -- 2022 -- 1946.jpg | Dietmar Rabich | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Vancouver_(BC,_Canada),_English_Bay_Beach_--_2022_--_1946.jpg |
 
 Fonts (SIL Open Font License 1.1, self-hosted, from Google Fonts): Space Grotesk (Florian Karsten), DM Sans (Colophon Foundry, Indian Type Foundry, Jonny Pinhorn), Playfair Display (Claus Eggers Sørensen). The favicon is an original SVG.
+New in v3:
 
-## Self-check (v2)
-Headless Chrome (Playwright) over HTTP at 1440 and 390 (touch at 390), plus dark color scheme: 150 checks, 142 passed. The 8 failures are 2 test-script issues repeated across the 4 runs, not site bugs:
-- "no element extends past viewport" flagged the hero parallax image, which is 2 px wider than the viewport but clipped by its `overflow:hidden` parent. Page scroll width equals the viewport at both 1440 and 390.
-- "flip card flips on keyboard focus" tabbed once from the vibe tab, which lands on the tab panel, not a card. Tabbing on to the first card does flip it (`:focus-visible`).
-Passed: console errors, failed/external requests, broken images, horizontal overflow, header behavior, vibe tabs, flip cards on click and tap (including flipping back), lightbox open/next/prev/swipe/Esc, vote, mobile bar and its links, tap targets ≥ 44 px, internal anchors, external links, button types, and no remaining calculator/assumptions/cost references. Not tested on a real phone or in Safari.
+| File(s) | Title (Commons) | Author | License | Source |
+|---|---|---|---|---|
+| images/night-skyline.webp, images/night-skyline-sm.webp | Night skyline - Vancouver, Canada - DSC00075.JPG | Daderot | [CC0](http://creativecommons.org/publicdomain/zero/1.0/deed.en) | https://commons.wikimedia.org/wiki/File:Night_skyline_-_Vancouver,_Canada_-_DSC00075.JPG |
+| images/gastown-night.webp, images/gastown-night-sm.webp | Gastown Steam Clock at Night.jpg | Vishaljawa | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Gastown_Steam_Clock_at_Night.jpg |
+| images/granville-night.webp, images/granville-night-sm.webp | Night View - Granville Island (4393524277).jpg | GoToVan | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | https://commons.wikimedia.org/wiki/File:Night_View_-_Granville_Island_(4393524277).jpg |
+| images/aquabus.webp, images/aquabus-sm.webp | Vancouver - Aquabus on False Creek 01.jpg | Photo by Joe Mabel | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Vancouver_-_Aquabus_on_False_Creek_01.jpg |
+| images/spanish-banks-pano.webp, images/spanish-banks-pano-sm.webp | Downtown Vancouver from Spanish Bank Beach October 2011.jpg | Steve from Austin, TX, USA | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | https://commons.wikimedia.org/wiki/File:Downtown_Vancouver_from_Spanish_Bank_Beach_October_2011.jpg |
+| images/kayak-deep-cove.webp, images/kayak-deep-cove-sm.webp | Kayaking in Deep Cove (31673692778).jpg | Jennifer C. | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | https://commons.wikimedia.org/wiki/File:Kayaking_in_Deep_Cove_(31673692778).jpg |
+| images/kayak-false-creek.webp, images/kayak-false-creek-sm.webp | Vancouver - two-person kayak on False Creek 01.jpg | Photo by Joe Mabel | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Vancouver_-_two-person_kayak_on_False_Creek_01.jpg |
+| images/whistler-village.webp, images/whistler-village-sm.webp | Whistler Village (2312325525).jpg | Kyle Pearce from Vancouver, Canada | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0) | https://commons.wikimedia.org/wiki/File:Whistler_Village_(2312325525).jpg |
+| images/chinatown.webp, images/chinatown-sm.webp | Vancouver Chinatown Street View.JPG | Kyle Lawrence | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Vancouver_Chinatown_Street_View.JPG |
+| images/chinatown-gate.webp, images/chinatown-gate-sm.webp | Millennium Gate, Vancouver's Chinatown National Historic Site of Canada, WLM2012.jpg | MRDXII | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | https://commons.wikimedia.org/wiki/File:Millennium_Gate,_Vancouver%27s_Chinatown_National_Historic_Site_of_Canada,_WLM2012.jpg |
+| images/market.webp, images/market-sm.webp | Granville Island Public Market 1.jpg | Ymblanter | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Granville_Island_Public_Market_1.jpg |
+| images/canada-place.webp, images/canada-place-sm.webp | Vancouver (BC, Canada), Canada Place -- 2022 -- 1852.jpg | Dietmar Rabich | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Vancouver_(BC,_Canada),_Canada_Place_--_2022_--_1852.jpg |
+| images/tsawwassen.webp, images/tsawwassen-sm.webp | 2018-11-03 BC Ferries SALISH RAVEN - IMO 9750294 at Tsawwassen Terminal 18-08-28.jpg | Gordon Leggett | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:2018-11-03_BC_Ferries_SALISH_RAVEN_-_IMO_9750294_at_Tsawwassen_Terminal_18-08-28.jpg |
+| images/pacific-central.webp, images/pacific-central-sm.webp | Pacific Central Station, Vancouver (6875183013).jpg | Reg Natarajan from Vancouver, Bogotá | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0) | https://commons.wikimedia.org/wiki/File:Pacific_Central_Station,_Vancouver_(6875183013).jpg |
+| images/skytrain.webp, images/skytrain-sm.webp | SkyTrain Mark 2 326.jpg | Exp691 | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) | https://commons.wikimedia.org/wiki/File:SkyTrain_Mark_2_326.jpg |
+| images/yaletown.webp, images/yaletown-sm.webp | Yaletown across the False Creek.jpg | Ymblanter | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) | https://commons.wikimedia.org/wiki/File:Yaletown_across_the_False_Creek.jpg |
+
+The map is an original hand-drawn SVG. The section icons are original inline SVGs.
+
+## Self-check (v3)
+Headless Chrome (Playwright) over HTTP at 1440 and 390 (touch at 390), each in light mode, dark mode and reduced motion: 192 checks, 192 passed, 0 failed. Covered: console errors and warnings, failed and external requests, broken images and alt text, horizontal overflow and unclipped elements past the viewport, body overflow-x clip, section order, savings note, map and legend, internal anchors, external links, button types, font preload crossorigin, lightbox touch-action, flip back face position, hero side padding and hidden scroll cue at 390, mobile bar and its links, header nav fit at 1440, hike flip cards (visible, flip and unflip by click or tap, back text not clipped, keyboard focus flip), lightbox (open, next/prev, image loads, mouse and touch swipe, Esc), dark mode toggle, vote confirmation and sms link, mobile bar hiding over the vote section, tap targets ≥ 44 px. Not tested on a real phone or in Safari.
