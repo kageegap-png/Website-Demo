@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="A long-weekend pitch for Vancouver, BC: 3-day itinerary, trains, hikes, costs for 5 and a vote.">
-<meta name="theme-color" content="#0b2a26">
-<title>Vancouver Long Weekend – a trip pitch for the crew</title>
+<meta name="description" content="Vancouver, BC for a Friday to Monday long weekend: adventure, views, food, city nights and day trips.">
+<meta name="theme-color" content="#08211d">
+<title>Vancouver – imagine us here</title>
 <link rel="preload" as="image" href="images/hero-skyline-sm.webp" media="(max-width: 700px)">
 <link rel="preload" as="image" href="images/hero-skyline.webp" media="(min-width: 701px)">
 <link rel="preload" as="font" type="font/woff2" href="fonts/space-grotesk.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="fonts/dm-sans.woff2" crossorigin>
-<script src="js/theme.js"></script>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script src="js/theme.js"></script>
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -20,15 +20,13 @@
 
 <header class="topbar" id="topbar">
   <div class="wrap topbar-row">
-    <a class="brand" href="#top"><span class="mark" aria-hidden="true">▲</span><span>Vancouver<span class="sr-only"> trip pitch</span><small>Long weekend · Summer 2027</small></span></a>
+    <a class="brand" href="#top"><span class="mark" aria-hidden="true">▲</span><span>Vancouver<small>Friday to Monday long weekend</small></span></a>
     <nav class="nav" aria-label="Sections">
-      <a href="#why">Why</a>
-      <a href="#itinerary">Itinerary</a>
-      <a href="#trains">Trains</a>
-      <a href="#hikes">Hikes</a>
-      <a href="#city">City</a>
-      <a href="#costs">Costs</a>
-      <a href="#bring">Packing</a>
+      <a href="#vibes">Vibes</a>
+      <a href="#weekend">Weekend ideas</a>
+      <a href="#daytrips">Day trips</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#goodtoknow">Good to know</a>
     </nav>
     <div class="top-actions">
       <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" aria-pressed="false">
@@ -42,406 +40,324 @@
 
 <main id="main">
 <span id="top"></span>
-<!-- ============ HERO ============ -->
+
+<!-- HERO -->
 <section class="hero" aria-labelledby="hero-title">
-  <div class="hero-media" id="hero-media">
+  <div class="hero-media" data-parallax="0.18">
     <img src="images/hero-skyline.webp" srcset="images/hero-skyline-sm.webp 800w, images/hero-skyline.webp 1600w" sizes="100vw" width="1600" height="898" alt="Downtown Vancouver skyline with the North Shore mountains rising behind it" fetchpriority="high" decoding="async">
   </div>
   <div class="wrap hero-inner">
-    <span class="eyebrow">5 of us · 1 long weekend · Summer 2027</span>
-    <h1 id="hero-title">Mountains, ocean, city. <em>One long weekend.</em></h1>
-    <p class="lede">Vancouver puts a seawall bike ride, a suspension bridge, a mountain summit and some of the best food in the Pacific Northwest inside three days, about a 3-hour nonstop flight from Phoenix. Here's the plan, the real costs, and why it should win the vote.</p>
+    <span class="eyebrow">Friday to Monday · one long weekend</span>
+    <h1 id="hero-title">Imagine us<em>in Vancouver.</em></h1>
+    <p class="lede">Mountains behind the skyline, ocean at the end of every street, and trails, bridges and great food all within reach. Leave Friday, fly home Monday night, and fill the days however we want.</p>
     <div class="hero-cta">
-      <a class="btn btn-gold" href="#itinerary">See the 3-day plan</a>
-      <a class="btn btn-ghost" href="#costs">Check the costs</a>
+      <a class="btn btn-gold" href="#vibes">Explore the vibes</a>
+      <a class="btn btn-ghost" href="#vote">Vote Vancouver</a>
     </div>
-    <div class="hero-stats">
-      <div><b>~3¼ h</b><span>Nonstop PHX → YVR</span></div>
-      <div><b>3 days</b><span>Fri–Sun or Sat–Mon</span></div>
-      <div><b>5 people</b><span>One place, split 5 ways</span></div>
-      <div><b>~$1,091</b><span>Per person, all-in <span class="est">Estimate</span></span></div>
+  </div>
+  <a class="scroll-cue" href="#intro" aria-label="Scroll down"><span>Scroll</span><i aria-hidden="true"></i></a>
+</section>
+
+<section class="intro" id="intro" aria-labelledby="intro-title">
+  <div class="wrap">
+    <span class="kicker reveal">Why this one</span>
+    <h2 id="intro-title" class="reveal">A big-trip feeling, close enough for a long weekend</h2>
+    <p class="reveal">Nothing here is booked or locked in. This is a showcase of what Vancouver could be for us, grouped by vibe, so everyone can picture their favorite version of the weekend.</p>
+    <div class="vibe-jump reveal">
+      <a href="#vibes" data-goto="adventure">🥾 Adventure</a>
+      <a href="#vibes" data-goto="views">🌄 Views</a>
+      <a href="#vibes" data-goto="food">🍜 Food</a>
+      <a href="#vibes" data-goto="nights">🌃 City nights</a>
+      <a href="#daytrips">⛴️ Day trips</a>
     </div>
   </div>
 </section>
 
-<div class="assume" role="note" aria-label="Planning assumptions">
-  <div class="wrap">
-    <strong>Assumptions (Kyle can correct):</strong>
-    <span class="chip">5 people</span><span class="chip">Flying from PHX</span><span class="chip">Long weekend</span><span class="chip">Summer 2027</span><span class="chip">Mid-range budget</span>
-    <span class="small muted">Prices are estimates in USD unless marked CAD. Rate: 1 USD = 1.4339 CAD (Bank of Canada, Dec 24, 2026).</span>
-  </div>
-</div>
-
-<!-- ============ WHY ============ -->
-<section class="section" id="why" aria-labelledby="why-title">
+<!-- VIBES -->
+<section class="section" id="vibes" aria-labelledby="vibes-title">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="kicker">Why Vancouver</span>
-      <h2 id="why-title">Big-trip scenery without burning vacation days</h2>
-      <p class="sec-lead">A long weekend only works if the destination delivers fast. Vancouver does: the airport train reaches downtown in about 25 minutes, and the mountains start at the edge of the city.</p>
-    </div>
-    <div class="grid why-grid">
-      <div class="card why reveal"><div class="ico" aria-hidden="true">✈️</div><h3>Easy nonstop from Phoenix</h3><p>WestJet, Air Canada and Porter fly PHX–YVR nonstop in roughly 3 h 10 m to 3 h 25 m. In summer, Phoenix and Vancouver are on the same clock, so there's no jet lag.</p></div>
-      <div class="card why reveal" style="--d:.06s"><div class="ico" aria-hidden="true">🏔️</div><h3>Mountains meet the ocean</h3><p>Ride the Stanley Park seawall in the morning and be on a North Shore summit or a gondola over Howe Sound the same afternoon.</p></div>
-      <div class="card why reveal" style="--d:.12s"><div class="ico" aria-hidden="true">🚆</div><h3>No rental car needed</h3><p>SkyTrain, buses and the SeaBus cover the city and North Shore. Shuttles run up the Sea-to-Sky Highway to Squamish and Whistler.</p></div>
-      <div class="card why reveal"><div class="ico" aria-hidden="true">🍜</div><h3>Serious food city</h3><p>Granville Island Public Market, sushi on Robson, Chinatown classics and patio season all summer.</p></div>
-      <div class="card why reveal" style="--d:.06s"><div class="ico" aria-hidden="true">☀️</div><h3>Mild summer weather</h3><p>Summer days are warm rather than scorching, a nice change from a Phoenix summer. Pack a light layer for evenings. <span class="est">Estimate</span></p></div>
-      <div class="card why reveal" style="--d:.12s"><div class="ico" aria-hidden="true">💵</div><h3>The US dollar goes further</h3><p>At 1.4339 CAD per USD, a C$100 dinner is about US$70. <span class="est">Estimate</span></p></div>
+      <span class="kicker">Pick your vibe</span>
+      <h2 id="vibes-title">Four ways to fall for Vancouver</h2>
+      <p class="sec-lead">Tap a vibe, then tap or hover a card to flip it. Prices are approximate.</p>
     </div>
 
-    <h3 style="margin-top:40px" class="reveal">Tap or hover a card</h3>
-    <div class="grid flip-grid">
-      <button class="flip reveal" type="button" aria-pressed="false">
-        <span class="flip-in">
-          <span class="face a"><img src="images/stanley-seawall-sm.webp" srcset="images/stanley-seawall-sm.webp 640w, images/stanley-seawall.webp 1200w" sizes="(min-width:900px) 360px, (min-width:640px) 50vw, 100vw" width="640" height="427" alt="Cyclists on the Stanley Park seawall with the downtown skyline behind" loading="lazy" decoding="async"><span class="cap"><h3>Stanley Park seawall</h3><span>Flip for the pitch →</span></span></span>
-          <span class="face b"><h3>Stanley Park seawall</h3><p>A flat, paved loop around a rainforest park, with beaches, totems and skyline views. Rent bikes near the park entrance.</p><p class="hint">Bike rental from about C$25 for 3 hours <span class="est">Estimate</span></p></span>
-        </span>
-      </button>
-      <button class="flip reveal" type="button" aria-pressed="false" style="--d:.06s">
-        <span class="flip-in">
-          <span class="face a"><img src="images/sea-to-sky-gondola-sm.webp" srcset="images/sea-to-sky-gondola-sm.webp 640w, images/sea-to-sky-gondola.webp 1200w" sizes="(min-width:900px) 360px, (min-width:640px) 50vw, 100vw" width="640" height="480" alt="Sea to Sky Gondola line above forested slopes near Squamish" loading="lazy" decoding="async"><span class="cap"><h3>Sea-to-Sky corridor</h3><span>Flip for the pitch →</span></span></span>
-          <span class="face b"><h3>Sea-to-Sky corridor</h3><p>The highway to Squamish and Whistler hugs Howe Sound under granite peaks. The gondola near Squamish gets you the view without a big hike.</p><p class="hint">Gondola from C$73.95 online <span class="est">Estimate</span></p></span>
-        </span>
-      </button>
-      <button class="flip reveal" type="button" aria-pressed="false" style="--d:.12s">
-        <span class="flip-in">
-          <span class="face a"><img src="images/granville-island-sm.webp" srcset="images/granville-island-sm.webp 640w, images/granville-island.webp 1200w" sizes="(min-width:900px) 360px, (min-width:640px) 50vw, 100vw" width="640" height="427" alt="Boats moored at the docks by Granville Island" loading="lazy" decoding="async"><span class="cap"><h3>Granville Island</h3><span>Flip for the pitch →</span></span></span>
-          <span class="face b"><h3>Granville Island</h3><p>Public Market food stalls, local brewers and buskers on False Creek. Ride the little Aquabus ferry across from downtown.</p><p class="hint">Free to wander</p></span>
-        </span>
-      </button>
-    </div>
-  </div>
-</section>
-
-<!-- ============ ITINERARY ============ -->
-<section class="section alt" id="itinerary" aria-labelledby="itin-title">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="kicker">Day by day</span>
-      <h2 id="itin-title">The 3-day plan</h2>
-      <p class="sec-lead">Built for a Friday–Sunday or Saturday–Monday long weekend. Day 1 assumes a morning nonstop out of PHX; if the flight lands later, slide Day 1's afternoon into the evening. Times are approximate.</p>
+    <div class="tabs" role="tablist" aria-label="Vibes" id="vibe-tabs">
+      <button class="tab" role="tab" type="button" id="tab-adventure" aria-controls="panel-adventure" aria-selected="true">🥾 Adventure</button>
+      <button class="tab" role="tab" type="button" id="tab-views" aria-controls="panel-views" aria-selected="false" tabindex="-1">🌄 Views</button>
+      <button class="tab" role="tab" type="button" id="tab-food" aria-controls="panel-food" aria-selected="false" tabindex="-1">🍜 Food</button>
+      <button class="tab" role="tab" type="button" id="tab-nights" aria-controls="panel-nights" aria-selected="false" tabindex="-1">🌃 City nights</button>
     </div>
 
-    <div class="tabs" role="tablist" aria-label="Itinerary days" id="day-tabs">
-      <button class="tab" role="tab" type="button" id="tab-d1" aria-controls="panel-d1" aria-selected="true">Day 1<small>Arrive + city</small></button>
-      <button class="tab" role="tab" type="button" id="tab-d2" aria-controls="panel-d2" aria-selected="false" tabindex="-1">Day 2<small>Sea-to-Sky</small></button>
-      <button class="tab" role="tab" type="button" id="tab-d3" aria-controls="panel-d3" aria-selected="false" tabindex="-1">Day 3<small>North Shore + fly home</small></button>
-    </div>
-
-    <div class="panel day" role="tabpanel" id="panel-d1" aria-labelledby="tab-d1" tabindex="0">
-      <div class="day-hero"><img src="images/granville-island-sm.webp" srcset="images/granville-island-sm.webp 640w, images/granville-island.webp 1200w" sizes="100vw" width="640" height="427" alt="Granville Island waterfront" loading="lazy" decoding="async"><div><h3>Day 1 · Land, ride the train, eat well</h3><p>Phoenix → Vancouver → seawall sunset</p></div></div>
-      <div class="slots">
-        <div class="slot"><h4><span class="t">Morning</span> Fly PHX → YVR</h4><ul><li>Take a morning nonstop (about 3¼ hours). Bring your passport book; a NEXUS card also works for air travel.</li><li>Clear Canadian customs and immigration at YVR.</li></ul></div>
-        <div class="slot"><h4><span class="t">Afternoon</span> Canada Line into town</h4><ul><li>Walk to YVR–Airport station and ride the Canada Line to downtown, about 25 minutes. Leaving the airport adds the C$6.50 YVR AddFare.</li><li>Drop bags at the rental, then take the Aquabus ferry across False Creek to <strong>Granville Island</strong> for a late lunch at the Public Market.</li></ul></div>
-        <div class="slot"><h4><span class="t">Evening</span> Seawall + sunset</h4><ul><li>Walk or rent bikes for the <strong>Stanley Park seawall</strong>, or stroll the beach at English Bay.</li><li>Dinner downtown or on Robson Street, then a drink with a view to kick off the weekend.</li></ul></div>
+    <!-- Adventure -->
+    <div class="panel" role="tabpanel" id="panel-adventure" aria-labelledby="tab-adventure" tabindex="0">
+      <div class="vibe-head"><h3>Adventure</h3><p>Forests, granite and a climb you'll brag about.</p></div>
+      <div class="cards">
+        <button class="flip reveal" type="button" aria-pressed="false">
+          <span class="flip-in">
+            <span class="face a"><img src="images/grouse-grind-sm.webp" srcset="images/grouse-grind-sm.webp 640w, images/grouse-grind.webp 1200w" sizes="(min-width:900px) 280px, (min-width:640px) 50vw, 100vw" width="640" height="480" alt="Steep wooden steps on the Grouse Grind" loading="lazy" decoding="async"><span class="cap"><span class="v">Adventure</span><h4>Grouse Grind</h4><span class="h">Tap to flip →</span></span></span>
+            <span class="face b"><h4>Grouse Grind</h4><p class="imagine">Imagine us racing up "Mother Nature's Stairmaster" and riding the gondola down with the whole city below.</p><p>2.9 km one way, 853 m of climbing, usually 1.5–2 hours up. Closed in winter; reopens in spring when conditions allow.</p><div class="chips"><span>Hard</span><span>Gondola down about C$20 <span class="approx">Approx.</span></span></div></span>
+          </span>
+        </button>
+        <button class="flip reveal" type="button" aria-pressed="false" style="--d:.06s">
+          <span class="flip-in">
+            <span class="face a"><img src="images/lynn-canyon-sm.webp" srcset="images/lynn-canyon-sm.webp 640w, images/lynn-canyon.webp 1200w" sizes="(min-width:900px) 280px, (min-width:640px) 50vw, 100vw" width="640" height="427" alt="Lynn Canyon suspension bridge in the forest" loading="lazy" decoding="async"><span class="cap"><span class="v">Adventure</span><h4>Lynn Canyon</h4><span class="h">Tap to flip →</span></span></span>
+            <span class="face b"><h4>Lynn Canyon</h4><p class="imagine">Imagine us crossing a swaying suspension bridge over a forest canyon, no ticket needed.</p><p>Free suspension bridge and easy forest trails on the North Shore, reachable by transit.</p><div class="chips"><span>Easy</span><span>Free</span></div></span>
+          </span>
+        </button>
+        <button class="flip reveal" type="button" aria-pressed="false" style="--d:.12s">
+          <span class="flip-in">
+            <span class="face a"><img src="images/stawamus-chief-sm.webp" srcset="images/stawamus-chief-sm.webp 640w, images/stawamus-chief.webp 1200w" sizes="(min-width:900px) 280px, (min-width:640px) 50vw, 100vw" width="640" height="436" alt="Howe Sound from the Stawamus Chief area near Squamish" loading="lazy" decoding="async"><span class="cap"><span class="v">Adventure</span><h4>The Stawamus Chief</h4><span class="h">Tap to flip →</span></span></span>
+            <span class="face b"><h4>The Stawamus Chief</h4><p class="imagine">Imagine us on top of a granite giant, looking down Howe Sound.</p><p>Near Squamish on the Sea-to-Sky Highway. First peak is about 3.7 km round trip with about 535 m of climbing, with steep sections and ladders.</p><div class="chips"><span>Hard</span><span>Shuttle from downtown</span></div></span>
+          </span>
+        </button>
+        <button class="flip reveal" type="button" aria-pressed="false" style="--d:.18s">
+          <span class="flip-in">
+            <span class="face a"><img src="images/deep-cove-sm.webp" srcset="images/deep-cove-sm.webp 640w, images/deep-cove.webp 1200w" sizes="(min-width:900px) 280px, (min-width:640px) 50vw, 100vw" width="640" height="427" alt="Deep Cove inlet with forested mountains" loading="lazy" decoding="async"><span class="cap"><span class="v">Adventure</span><h4>Quarry Rock</h4><span class="h">Tap to flip →</span></span></span>
+            <span class="face b"><h4>Quarry Rock</h4><p class="imagine">Imagine us hiking through old-growth forest to a lookout over Indian Arm, then grabbing pastries in Deep Cove.</p><p>3.8 km round trip, about 1.5–2 hours, moderate.</p><div class="chips"><span>Moderate</span><span>Bus to Deep Cove</span></div></span>
+          </span>
+        </button>
       </div>
-      <div class="day-foot"><span class="chip">Canada Line</span><span class="chip">Granville Island</span><span class="chip">Stanley Park</span></div>
     </div>
 
-    <div class="panel day" role="tabpanel" id="panel-d2" aria-labelledby="tab-d2" tabindex="0" hidden>
-      <div class="day-hero"><img src="images/stawamus-chief-sm.webp" srcset="images/stawamus-chief-sm.webp 640w, images/stawamus-chief.webp 1200w" sizes="100vw" width="640" height="436" alt="View over Howe Sound from the Stawamus Chief area near Squamish" loading="lazy" decoding="async"><div><h3>Day 2 · Sea-to-Sky day: Squamish</h3><p>Gondola views, the Chief, and Gastown at night</p></div></div>
-      <div class="slots">
-        <div class="slot"><h4><span class="t">Morning</span> Shuttle to Squamish</h4><ul><li>Coffee and breakfast downtown, then a Sea-to-Sky shuttle (Skylynx or Epic Rides) from downtown toward Squamish, roughly an hour each way. <span class="est">Estimate</span></li><li>Option A: ride the <strong>Sea to Sky Gondola</strong> up for suspension-bridge and Howe Sound views.</li></ul></div>
-        <div class="slot"><h4><span class="t">Afternoon</span> Hike or viewpoints</h4><ul><li>Option B for keen hikers: the <strong>Stawamus Chief</strong> (first peak about 3.7 km round trip, hard). Start early and bring lots of water.</li><li>Lunch in Squamish, then shuttle back to Vancouver by late afternoon.</li></ul></div>
-        <div class="slot"><h4><span class="t">Evening</span> Gastown + Chinatown</h4><ul><li>See the <strong>Gastown steam clock</strong>, walk the cobblestones, and have dinner at a Gastown or Chinatown spot such as Phnom Penh.</li></ul></div>
+    <!-- Views -->
+    <div class="panel" role="tabpanel" id="panel-views" aria-labelledby="tab-views" tabindex="0" hidden>
+      <div class="vibe-head"><h3>Views</h3><p>The kind of scenery that ends up as everyone's wallpaper.</p></div>
+      <div class="cards">
+        <button class="flip reveal" type="button" aria-pressed="false">
+          <span class="flip-in">
+            <span class="face a"><img src="images/sea-to-sky-gondola-sm.webp" srcset="images/sea-to-sky-gondola-sm.webp 640w, images/sea-to-sky-gondola.webp 1200w" sizes="(min-width:900px) 280px, (min-width:640px) 50vw, 100vw" width="640" height="480" alt="Sea to Sky Gondola line above forested slopes near Squamish" loading="lazy" decoding="async"><span class="cap"><span class="v">Views</span><h4>Sea to Sky Gondola</h4><span class="h">Tap to flip →</span></span></span>
+            <span class="face b"><h4>Sea to Sky Gondola</h4><p class="imagine">Imagine us gliding up over Howe Sound, then crossing the summit suspension bridge.</p><p>Near Squamish. Round-trip gondola, summit trails and lodge.</p><div class="chips"><span>From about C$74 online <span class="approx">Approx.</span></span></div></span>
+          </span>
+        </button>
+        <button class="flip reveal" type="button" aria-pressed="false" style="--d:.06s">
+          <span class="flip-in">
+            <span class="face a"><img src="images/capilano-sm.webp" srcset="images/capilano-sm.webp 640w, images/capilano.webp 1200w" sizes="(min-width:900px) 280px, (min-width:640px) 50vw, 100vw" width="640" height="359" alt="Capilano Suspension Bridge" loading="lazy" decoding="async"><span class="cap"><span class="v">Views</span><h4>Capilano Suspension Bridge</h4><span class="h">Tap to flip →</span></span></span>
+            <span class="face b"><h4>Capilano Suspension Bridge</h4><p class="imagine">Imagine us high above the Capilano River, surrounded by rainforest.</p><p>137 m bridge, plus Treetops Adventure and Cliffwalk. Lynn Canyon is the free alternative.</p><div class="chips"><span>About C$77 online <span class="approx">Approx.</span></span></div></span>
+          </span>
+        </button>
+        <button class="flip reveal" type="button" aria-pressed="false" style="--d:.12s">
+          <span class="flip-in">
+            <span class="face a"><img src="images/stanley-seawall-sm.webp" srcset="images/stanley-seawall-sm.webp 640w, images/stanley-seawall.webp 1200w" sizes="(min-width:900px) 280px, (min-width:640px) 50vw, 100vw" width="640" height="427" alt="Cyclists on the Stanley Park seawall with the downtown skyline behind" loading="lazy" decoding="async"><span class="cap"><span class="v">Views</span><h4>Stanley Park seawall</h4><span class="h">Tap to flip →</span></span></span>
+            <span class="face b"><h4>Stanley Park seawall</h4><p class="imagine">Imagine us biking the seawall together, with beaches, forest and the Lions Gate Bridge along the way.</p><p>A flat, paved path around Stanley Park, right beside downtown.</p><div class="chips"><span>Bike about C$25 for 3 h <span class="approx">Approx.</span></span></div></span>
+          </span>
+        </button>
+        <button class="flip reveal" type="button" aria-pressed="false" style="--d:.18s">
+          <span class="flip-in">
+            <span class="face a"><img src="images/english-bay-sm.webp" srcset="images/english-bay-sm.webp 640w, images/english-bay.webp 1200w" sizes="(min-width:900px) 280px, (min-width:640px) 50vw, 100vw" width="640" height="427" alt="English Bay shoreline" loading="lazy" decoding="async"><span class="cap"><span class="v">Views</span><h4>English Bay sunsets</h4><span class="h">Tap to flip →</span></span></span>
+            <span class="face b"><h4>English Bay sunsets</h4><p class="imagine">Imagine us on the sand at English Bay as the sun drops behind the mountains across the water.</p><p>A classic west-end beach for an evening walk.</p><div class="chips"><span>Free</span></div></span>
+          </span>
+        </button>
       </div>
-      <div class="day-foot"><span class="chip">Sea to Sky Gondola</span><span class="chip">Stawamus Chief</span><span class="chip">Gastown</span></div>
-      <p class="small muted">Swap option: if the group prefers to stay in the city, do Grouse Grind + Lynn Canyon on the North Shore instead (see Hikes).</p>
     </div>
 
-    <div class="panel day" role="tabpanel" id="panel-d3" aria-labelledby="tab-d3" tabindex="0" hidden>
-      <div class="day-hero"><img src="images/lynn-canyon-sm.webp" srcset="images/lynn-canyon-sm.webp 640w, images/lynn-canyon.webp 1200w" sizes="100vw" width="640" height="427" alt="Lynn Canyon suspension bridge in the forest" loading="lazy" decoding="async"><div><h3>Day 3 · North Shore, then home</h3><p>Free suspension bridge, Deep Cove, fly back</p></div></div>
-      <div class="slots">
-        <div class="slot"><h4><span class="t">Morning</span> Lynn Canyon or Quarry Rock</h4><ul><li>Bus or SeaBus + bus to the North Shore. <strong>Lynn Canyon</strong> has a free suspension bridge and forest trails.</li><li>Or take the bus to Deep Cove and hike <strong>Quarry Rock</strong> (3.8 km round trip), then grab a pastry in the village.</li></ul></div>
-        <div class="slot"><h4><span class="t">Afternoon</span> Brunch + last wander</h4><ul><li>Brunch, last-minute souvenirs, and a final walk along the water.</li><li>Canada Line back to YVR. Allow time for US preclearance at the airport.</li></ul></div>
-        <div class="slot"><h4><span class="t">Evening</span> Fly YVR → PHX</h4><ul><li>Afternoon or evening nonstop home, about 3¼ hours. Pick flights that leave enough time after checkout.</li></ul></div>
+    <!-- Food -->
+    <div class="panel" role="tabpanel" id="panel-food" aria-labelledby="tab-food" tabindex="0" hidden>
+      <div class="vibe-head"><h3>Food</h3><p>Markets, sushi, noodles and donuts worth the trip alone.</p></div>
+      <div class="cards">
+        <button class="flip reveal" type="button" aria-pressed="false">
+          <span class="flip-in">
+            <span class="face a"><img src="images/granville-island-sm.webp" srcset="images/granville-island-sm.webp 640w, images/granville-island.webp 1200w" sizes="(min-width:900px) 280px, (min-width:640px) 50vw, 100vw" width="640" height="427" alt="Boats moored at the docks by Granville Island" loading="lazy" decoding="async"><span class="cap"><span class="v">Food</span><h4>Granville Island</h4><span class="h">Tap to flip →</span></span></span>
+            <span class="face b"><h4>Granville Island</h4><p class="imagine">Imagine us grazing our way through the Public Market, everyone picking something different.</p><p>Food stalls, local makers and the little Aquabus ferries across False Creek.</p><div class="chips"><span>Free to wander</span></div></span>
+          </span>
+        </button>
+        <button class="flip reveal" type="button" aria-pressed="false" style="--d:.06s">
+          <span class="flip-in">
+            <span class="face a"><img src="images/false-creek-sm.webp" srcset="images/false-creek-sm.webp 640w, images/false-creek.webp 1200w" sizes="(min-width:900px) 280px, (min-width:640px) 50vw, 100vw" width="640" height="427" alt="Science World on False Creek" loading="lazy" decoding="async"><span class="cap"><span class="v">Food</span><h4>Sushi &amp; street food</h4><span class="h">Tap to flip →</span></span></span>
+            <span class="face b"><h4>Sushi &amp; street food</h4><p class="imagine">Imagine us sharing plates and arguing over who ordered the best thing.</p><p>Well-known names: Miku for sushi, Japadog for Japanese-style hot dogs, Tacofino for tacos.</p><div class="chips"><span>Check hours before going</span></div></span>
+          </span>
+        </button>
+        <button class="flip reveal" type="button" aria-pressed="false" style="--d:.12s">
+          <span class="flip-in">
+            <span class="face a"><img src="images/gastown-steam-clock-sm.webp" srcset="images/gastown-steam-clock-sm.webp 480w, images/gastown-steam-clock.webp 900w" sizes="(min-width:900px) 280px, (min-width:640px) 50vw, 100vw" width="480" height="853" alt="Gastown steam clock" loading="lazy" decoding="async"><span class="cap"><span class="v">Food</span><h4>Chinatown classics</h4><span class="h">Tap to flip →</span></span></span>
+            <span class="face b"><h4>Chinatown classics</h4><p class="imagine">Imagine us squeezed around a table at Phnom Penh, passing plates of wings.</p><p>Phnom Penh is a long-running Chinatown favorite.</p><div class="chips"><span>Near Gastown</span></div></span>
+          </span>
+        </button>
+        <button class="flip reveal" type="button" aria-pressed="false" style="--d:.18s">
+          <span class="flip-in">
+            <span class="face a"><img src="images/kitsilano-beach-sm.webp" srcset="images/kitsilano-beach-sm.webp 640w, images/kitsilano-beach.webp 1200w" sizes="(min-width:900px) 280px, (min-width:640px) 50vw, 100vw" width="640" height="427" alt="Kitsilano Beach" loading="lazy" decoding="async"><span class="cap"><span class="v">Food</span><h4>Sweet stops</h4><span class="h">Tap to flip →</span></span></span>
+            <span class="face b"><h4>Sweet stops</h4><p class="imagine">Imagine us with warm donuts from Lee's Donuts, walking off lunch by the water.</p><p>Lee's Donuts is a Granville Island staple.</p><div class="chips"><span>Granville Island</span></div></span>
+          </span>
+        </button>
       </div>
-      <div class="day-foot"><span class="chip">Lynn Canyon (free)</span><span class="chip">Quarry Rock</span><span class="chip">Deep Cove</span></div>
     </div>
 
-    <div class="addon reveal">
-      <h3>Optional add-on day (make it a 4-day weekend)</h3>
-      <p>If everyone can take one more day, add a <strong>Whistler day trip</strong> by shuttle (about 1 h 45 m each way from downtown), or a <strong>Victoria day</strong>: BC Ferries from Tsawwassen to Swartz Bay takes 1 h 35 m each way, plus the trip to and from the terminals. Either one makes a relaxed extra day without changing the core plan.</p>
-    </div>
-  </div>
-</section>
-
-<!-- ============ TRAINS ============ -->
-<section class="section" id="trains" aria-labelledby="trains-title">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="kicker">Getting around</span>
-      <h2 id="trains-title">Trains, gondolas and shuttles that fit 3 days</h2>
-      <p class="sec-lead">What you'll actually use on a long weekend, plus honest verdicts. Multi-day rail trips are further down in “If we had more time”.</p>
-    </div>
-
-    <div class="table-wrap train-table reveal">
-      <table>
-        <thead><tr><th scope="col">Option</th><th scope="col">Price</th><th scope="col">Duration</th><th scope="col">Worth it?</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Canada Line, YVR → downtown</th><td>Weekday adult cash fare C$5.10 (2 zones) + C$6.50 YVR AddFare = C$11.60. Evenings after 6:30 pm and weekends are 1 zone (C$3.50) + AddFare. <span class="est">Estimate</span></td><td>About 25 min to Waterfront <span class="est">Estimate</span></td><td><span class="verdict v-yes">Yes, best airport link</span></td></tr>
-          <tr><th scope="row">SkyTrain / bus around town</th><td>Adult cash C$3.50 for 1 zone; buses are always 1 zone. Contactless tap works. <span class="est">Estimate</span></td><td>Short hops</td><td><span class="verdict v-yes">Yes</span></td></tr>
-          <tr><th scope="row">Sea-to-Sky shuttle to Squamish / Whistler (Skylynx)</th><td>Downtown → Whistler/Squamish from C$32 one way, C$42 round trip (winter/spring 2026–27 rates; summer 2027 may differ). <span class="est">Estimate</span></td><td>About 1 h to Squamish; about 2 h to Whistler <span class="est">Estimate</span></td><td><span class="verdict v-yes">Yes, for Day 2</span></td></tr>
-          <tr><th scope="row">Epic Rides shuttle to Whistler</th><td>C$33.50 one way, C$44 round trip downtown ↔ Whistler; group discounts for 6+ (we're 5). <span class="est">Estimate</span></td><td>About 1 h 45 m nonstop</td><td><span class="verdict v-maybe">Good for the add-on day</span></td></tr>
-          <tr><th scope="row">Sea to Sky Gondola (Squamish)</th><td>Adult round trip from C$73.95 online, C$81.95 at the window. <span class="est">Estimate</span></td><td>About 10 min ride up; 2–3 h visit <span class="est">Estimate</span></td><td><span class="verdict v-yes">Yes, big views, little effort</span></td></tr>
-          <tr><th scope="row">Rocky Mountaineer to Whistler</th><td>—</td><td>—</td><td><span class="verdict v-no">Not running in 2027</span></td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="train-cards">
-      <div class="card tcard"><h3>Canada Line, YVR → downtown</h3><dl class="kv"><dt>Price</dt><dd>Weekday adult cash C$5.10 + C$6.50 YVR AddFare = C$11.60. Evenings/weekends C$3.50 + AddFare. <span class="est">Estimate</span></dd><dt>Duration</dt><dd>About 25 min <span class="est">Estimate</span></dd></dl><span class="verdict v-yes">Yes, best airport link</span></div>
-      <div class="card tcard"><h3>SkyTrain / bus around town</h3><dl class="kv"><dt>Price</dt><dd>Adult cash C$3.50 for 1 zone; buses always 1 zone. <span class="est">Estimate</span></dd><dt>Duration</dt><dd>Short hops</dd></dl><span class="verdict v-yes">Yes</span></div>
-      <div class="card tcard"><h3>Skylynx shuttle to Squamish / Whistler</h3><dl class="kv"><dt>Price</dt><dd>From C$32 one way, C$42 round trip (2026–27 winter/spring rates). <span class="est">Estimate</span></dd><dt>Duration</dt><dd>About 1 h to Squamish <span class="est">Estimate</span></dd></dl><span class="verdict v-yes">Yes, for Day 2</span></div>
-      <div class="card tcard"><h3>Epic Rides to Whistler</h3><dl class="kv"><dt>Price</dt><dd>C$33.50 one way, C$44 round trip. <span class="est">Estimate</span></dd><dt>Duration</dt><dd>About 1 h 45 m nonstop</dd></dl><span class="verdict v-maybe">Good for the add-on day</span></div>
-      <div class="card tcard"><h3>Sea to Sky Gondola</h3><dl class="kv"><dt>Price</dt><dd>Adult from C$73.95 online, C$81.95 window. <span class="est">Estimate</span></dd><dt>Duration</dt><dd>About 10 min up; 2–3 h visit <span class="est">Estimate</span></dd></dl><span class="verdict v-yes">Yes, big views, little effort</span></div>
-      <div class="card tcard"><h3>Rocky Mountaineer to Whistler</h3><p class="muted">Not running in 2027.</p><span class="verdict v-no">Discontinued route</span></div>
-    </div>
-
-    <div class="note reveal"><p><strong>Heads up:</strong> Rocky Mountaineer's “Rainforest to Gold Rush” route, which ran from North Vancouver through Whistler, is not operating for the 2027 season because of track-management changes, according to Rocky Mountaineer. For a long weekend the shuttles above are the practical Sea-to-Sky option anyway.</p></div>
-    <p class="small muted">The YVR AddFare applies to trips <em>starting</em> at YVR–Airport, Sea Island Centre or Templeton stations, at all times. Stored-value Compass fares are a bit cheaper than cash fares.</p>
-  </div>
-</section>
-
-<!-- ============ HIKES ============ -->
-<section class="section alt" id="hikes" aria-labelledby="hikes-title">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="kicker">Hikes</span>
-      <h2 id="hikes-title">Trails for every energy level</h2>
-      <p class="sec-lead">Filter by difficulty. Distances and times come from trail guides and are approximate.</p>
-    </div>
-    <div class="filters" role="group" aria-label="Filter hikes by difficulty" id="hike-filters">
-      <button type="button" data-filter="all" aria-pressed="true">All</button>
-      <button type="button" data-filter="easy" aria-pressed="false">Easy</button>
-      <button type="button" data-filter="moderate" aria-pressed="false">Moderate</button>
-      <button type="button" data-filter="hard" aria-pressed="false">Hard</button>
-      <button type="button" data-filter="stretch" aria-pressed="false">Stretch / more time</button>
-    </div>
-    <p class="count" id="hike-count" aria-live="polite">Showing 6 hikes</p>
-    <div class="grid hike-grid" id="hike-grid">
-      <article class="card hike" data-level="easy"><div class="pic"><img src="images/lynn-canyon-sm.webp" width="640" height="427" alt="Lynn Canyon suspension bridge" loading="lazy" decoding="async"><span class="lvl">Easy</span></div><div class="body"><h3>Lynn Canyon Park</h3><div class="meta"><span>Free bridge</span><span>1–2 h loop</span><span>~2–4 km</span></div><p>Forest trails and a free suspension bridge. <strong>No car:</strong> SeaBus to Lonsdale Quay, then a bus toward Lynn Valley. <span class="est">Estimate</span></p></div></article>
-      <article class="card hike" data-level="moderate"><div class="pic"><img src="images/deep-cove-sm.webp" width="640" height="427" alt="Deep Cove inlet with forested mountains" loading="lazy" decoding="async"><span class="lvl">Moderate</span></div><div class="body"><h3>Quarry Rock (Deep Cove)</h3><div class="meta"><span>3.8 km round trip</span><span>1.5–2 h</span><span>~100 m net gain</span></div><p>Old-growth forest to a lookout over Indian Arm. <strong>No car:</strong> bus to Deep Cove from downtown or via the North Shore. <span class="est">Estimate</span></p></div></article>
-      <article class="card hike" data-level="hard"><div class="pic"><img src="images/grouse-grind-sm.webp" width="640" height="480" alt="Steep wooden steps on the Grouse Grind" loading="lazy" decoding="async"><span class="lvl">Hard</span></div><div class="body"><h3>Grouse Grind</h3><div class="meta"><span>2.9 km one way</span><span>1.5–2 h up</span><span>853 m gain</span></div><p>The “Mother Nature's Stairmaster”. Ride the gondola down: download ticket C$20 online. Closed in winter; reopens in spring when conditions allow. <strong>No car:</strong> bus to Grouse Mountain. <span class="est">Estimate</span></p></div></article>
-      <article class="card hike" data-level="hard"><div class="pic"><img src="images/stawamus-chief-sm.webp" width="640" height="436" alt="Stawamus Chief cliffs above Howe Sound" loading="lazy" decoding="async"><span class="lvl">Hard</span></div><div class="body"><h3>Stawamus Chief (first peak)</h3><div class="meta"><span>3.7 km round trip</span><span>3–4 h</span><span>535 m net gain</span></div><p>Steep granite with ladders and huge Howe Sound views, right by the Sea to Sky Gondola. <strong>No car:</strong> Sea-to-Sky shuttle to Squamish. <span class="est">Estimate</span></p></div></article>
-      <article class="card hike" data-level="moderate" data-stretch="true"><div class="pic"><img src="images/joffre-lakes-sm.webp" width="640" height="413" alt="Turquoise Joffre Lakes surrounded by glaciers" loading="lazy" decoding="async"><span class="lvl stretch">Moderate · Stretch</span></div><div class="body"><h3>Joffre Lakes</h3><div class="meta"><span>7.4 km round trip</span><span>3–5 h</span><span>491 m gain</span></div><p>Three glacier-fed turquoise lakes past Pemberton. In 2026 a free day-use pass was required May 11–Oct 25, released 2 days ahead at 7 am, max 4 per booking, and the park had periodic closures. 2027 rules aren't published yet. <strong>No car:</strong> seasonal shuttles such as Parkbus, when scheduled. <span class="est">Estimate</span></p></div></article>
-      <article class="card hike" data-level="hard" data-stretch="true"><div class="pic"><img src="images/garibaldi-lake-sm.webp" width="640" height="390" alt="Garibaldi Lake seen from Panorama Ridge" loading="lazy" decoding="async"><span class="lvl stretch">Hard · Stretch</span></div><div class="body"><h3>Garibaldi Lake / Panorama Ridge</h3><div class="meta"><span>18 km / 29 km round trip</span><span>5–6 h / ~11 h</span><span>810 m / 1,520 m gain</span></div><p>Bucket-list alpine lakes, but too long for this weekend. Garibaldi trailheads needed free vehicle day-use passes on peak days in summer 2026. <strong>No car:</strong> hard; seasonal shuttles only. Better as an overnight. <span class="est">Estimate</span></p></div></article>
-    </div>
-  </div>
-</section>
-
-<!-- ============ CITY ============ -->
-<section class="section" id="city" aria-labelledby="city-title">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="kicker">City things to do</span>
-      <h2 id="city-title">More than enough for a long weekend</h2>
-      <p class="sec-lead">Hover a card for details. Tap any photo to open the gallery.</p>
-    </div>
-    <div class="grid city-grid">
-      <div class="card city reveal"><span class="tag">Day 1</span><h3>Stanley Park seawall by bike</h3><p>Ride the paved loop past beaches, forest and the Lions Gate Bridge.</p><div class="meta"><span>Bike from ~C$25 / 3 h</span></div></div>
-      <div class="card city reveal" style="--d:.05s"><span class="tag">Day 1</span><h3>Granville Island</h3><p>Public Market, artisan shops and the tiny Aquabus ferries on False Creek.</p><div class="meta"><span>Free to explore</span></div></div>
-      <div class="card city reveal" style="--d:.1s"><span class="tag">Day 2</span><h3>Gastown</h3><p>Cobblestone streets, the steam clock, restaurants and bars.</p><div class="meta"><span>Free</span></div></div>
-      <div class="card city reveal"><span class="tag">Optional</span><h3>Capilano Suspension Bridge Park</h3><p>The famous bridge, Treetops Adventure and Cliffwalk. Lynn Canyon is the free alternative.</p><div class="meta"><span>~C$76.95 online <span class="est">Estimate</span></span></div></div>
-      <div class="card city reveal" style="--d:.05s"><span class="tag">Food</span><h3>Food spots</h3><p>Well-known picks: Granville Island Public Market, Miku for sushi, Japadog, Tacofino, Phnom Penh in Chinatown, and Lee's Donuts.</p><div class="meta"><span>Check hours before going</span></div></div>
-      <div class="card city reveal" style="--d:.1s"><span class="tag">Add-on day</span><h3>Whistler day trip or Victoria ferry</h3><p>Shuttle to Whistler village, or BC Ferries to Vancouver Island (1 h 35 m crossing; adult foot passenger C$21 one way at the terminal). <span class="est">Estimate</span></p><div class="meta"><span>Best with an extra day</span></div></div>
-    </div>
-
-    <div class="filters gal-filters" role="group" aria-label="Filter gallery" id="gal-filters">
-      <button type="button" data-gal="all" aria-pressed="true">All photos</button>
-      <button type="button" data-gal="city" aria-pressed="false">City</button>
-      <button type="button" data-gal="nature" aria-pressed="false">Nature &amp; hikes</button>
-      <button type="button" data-gal="daytrip" aria-pressed="false">Day trips</button>
-    </div>
-    <div class="gallery" id="gallery">
-      <button class="g-item" type="button" data-cat="city" data-full="images/skyline-flag.webp" data-caption="Downtown Vancouver waterfront and skyline"><img src="images/skyline-flag-sm.webp" width="640" height="427" alt="Downtown Vancouver waterfront and skyline" loading="lazy" decoding="async"><span>Downtown skyline</span></button>
-      <button class="g-item" type="button" data-cat="city" data-full="images/stanley-seawall.webp" data-caption="Stanley Park seawall"><img src="images/stanley-seawall-sm.webp" width="640" height="427" alt="Stanley Park seawall" loading="lazy" decoding="async"><span>Stanley Park seawall</span></button>
-      <button class="g-item" type="button" data-cat="city" data-full="images/granville-island.webp" data-caption="Granville Island docks"><img src="images/granville-island-sm.webp" width="640" height="427" alt="Granville Island docks" loading="lazy" decoding="async"><span>Granville Island</span></button>
-      <button class="g-item" type="button" data-cat="city" data-full="images/gastown-steam-clock.webp" data-caption="Gastown steam clock"><img src="images/gastown-steam-clock-sm.webp" width="480" height="853" alt="Gastown steam clock" loading="lazy" decoding="async"><span>Gastown steam clock</span></button>
-      <button class="g-item" type="button" data-cat="nature" data-full="images/capilano.webp" data-caption="Capilano Suspension Bridge"><img src="images/capilano-sm.webp" width="640" height="359" alt="Capilano Suspension Bridge" loading="lazy" decoding="async"><span>Capilano Suspension Bridge</span></button>
-      <button class="g-item" type="button" data-cat="nature" data-full="images/lynn-canyon.webp" data-caption="Lynn Canyon suspension bridge"><img src="images/lynn-canyon-sm.webp" width="640" height="427" alt="Lynn Canyon suspension bridge" loading="lazy" decoding="async"><span>Lynn Canyon</span></button>
-      <button class="g-item" type="button" data-cat="nature" data-full="images/grouse-grind.webp" data-caption="Steps on the Grouse Grind"><img src="images/grouse-grind-sm.webp" width="640" height="480" alt="Steps on the Grouse Grind" loading="lazy" decoding="async"><span>Grouse Grind</span></button>
-      <button class="g-item" type="button" data-cat="nature" data-full="images/deep-cove.webp" data-caption="Deep Cove, start of the Quarry Rock trail"><img src="images/deep-cove-sm.webp" width="640" height="427" alt="Deep Cove, start of the Quarry Rock trail" loading="lazy" decoding="async"><span>Deep Cove</span></button>
-      <button class="g-item" type="button" data-cat="city" data-full="images/kitsilano-beach.webp" data-caption="Kitsilano Beach"><img src="images/kitsilano-beach-sm.webp" width="640" height="427" alt="Kitsilano Beach" loading="lazy" decoding="async"><span>Kitsilano Beach</span></button>
-      <button class="g-item" type="button" data-cat="city" data-full="images/english-bay.webp" data-caption="English Bay"><img src="images/english-bay-sm.webp" width="640" height="427" alt="English Bay shoreline" loading="lazy" decoding="async"><span>English Bay</span></button>
-      <button class="g-item" type="button" data-cat="city" data-full="images/false-creek.webp" data-caption="Science World on False Creek"><img src="images/false-creek-sm.webp" width="640" height="427" alt="Science World on False Creek" loading="lazy" decoding="async"><span>False Creek</span></button>
-      <button class="g-item" type="button" data-cat="city" data-full="images/lions-gate.webp" data-caption="Lions Gate Bridge from Stanley Park"><img src="images/lions-gate-sm.webp" width="640" height="478" alt="Lions Gate Bridge from Stanley Park" loading="lazy" decoding="async"><span>Lions Gate Bridge</span></button>
-      <button class="g-item" type="button" data-cat="daytrip" data-full="images/sea-to-sky-gondola.webp" data-caption="Sea to Sky Gondola near Squamish"><img src="images/sea-to-sky-gondola-sm.webp" width="640" height="480" alt="Sea to Sky Gondola near Squamish" loading="lazy" decoding="async"><span>Sea to Sky Gondola</span></button>
-      <button class="g-item" type="button" data-cat="daytrip" data-full="images/stawamus-chief.webp" data-caption="Howe Sound from the Stawamus Chief area"><img src="images/stawamus-chief-sm.webp" width="640" height="436" alt="Howe Sound from the Stawamus Chief area" loading="lazy" decoding="async"><span>Stawamus Chief</span></button>
-      <button class="g-item" type="button" data-cat="daytrip" data-full="images/victoria-harbour.webp" data-caption="Inner Harbour, Victoria"><img src="images/victoria-harbour-sm.webp" width="640" height="360" alt="Inner Harbour and the Fairmont Empress, Victoria" loading="lazy" decoding="async"><span>Victoria Inner Harbour</span></button>
-      <button class="g-item" type="button" data-cat="nature" data-full="images/canada-line.webp" data-caption="Canada Line train"><img src="images/canada-line-sm.webp" width="640" height="480" alt="Canada Line train" loading="lazy" decoding="async"><span>Canada Line</span></button>
-    </div>
-    <p class="small muted" style="margin-top:10px">Photos are license-free images from Wikimedia Commons, credited in the README. They show the places, not our group.</p>
-  </div>
-</section>
-
-<!-- ============ IF MORE TIME ============ -->
-<section class="section deep" id="more-time" aria-labelledby="more-title">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="kicker">If we had more time</span>
-      <h2 id="more-title">Save these for a longer trip</h2>
-      <p class="sec-lead">Great, but they don't fit a 3-day long weekend.</p>
-    </div>
-    <div class="grid city-grid">
-      <div class="card city reveal"><span class="tag">Multi-day rail</span><h3>Rocky Mountaineer</h3><p>Scenic daylight trains from Vancouver toward the Rockies (for example via Kamloops to Banff or Jasper), usually sold as multi-day packages with hotels. Packages commonly start in the thousands of dollars per person. <span class="est">Estimate</span> The Whistler route isn't running in 2027.</p><span class="verdict v-no">Needs extra days</span></div>
-      <div class="card city reveal" style="--d:.05s"><span class="tag">Cross-border rail</span><h3>Amtrak Cascades to Seattle</h3><p>About 4–5 hours each way between Pacific Central Station and Seattle, fares from about US$50 one way. A day trip eats the whole day and means two border crossings, so it's better as part of a longer trip. Everyone needs a passport. <span class="est">Estimate</span></p><span class="verdict v-maybe">Only with more days</span></div>
-      <div class="card city reveal" style="--d:.1s"><span class="tag">Big hikes</span><h3>Garibaldi Lake &amp; Panorama Ridge</h3><p>18 km and 29 km round trips. Incredible, but full-day efforts best done with an overnight or a dedicated day.</p><span class="verdict v-maybe">Stretch</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ COSTS ============ -->
-<section class="section" id="costs" aria-labelledby="costs-title">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <span class="kicker">Costs</span>
-      <h2 id="costs-title">What the weekend costs</h2>
-      <p class="sec-lead">Defaults: 5 people, 3 nights, Airbnb, mid-range. All figures are <strong>estimates</strong> in USD, converted at <strong>1 USD = 1.4339 CAD</strong> (Bank of Canada daily rate, Dec 24, 2026). Summer 2027 prices will differ.</p>
-    </div>
-
-    <div class="compare" style="margin-bottom:22px">
-      <div class="card cmp best reveal"><span class="ribbon">Best value</span><h3>Airbnb for 5 · 3 nights</h3><p class="price">~$1,091 <small style="font-size:.9rem;font-weight:500">per person</small></p><p class="muted">About <strong>$5,454 for the group of 5</strong>. Whole place split 5 ways, with a kitchen to save on food. Lodging: C$400/night + C$200 fees, about $195 per person. <span class="est">Estimate</span></p></div>
-      <div class="card cmp reveal" style="--d:.06s"><h3>Hotels · 3 rooms · 3 nights</h3><p class="price">~$1,428 <small style="font-size:.9rem;font-weight:500">per person</small></p><p class="muted">About <strong>$7,142 for the group of 5</strong>. Three rooms (2 + 2 + 1) with daily housekeeping. Lodging: C$400/room/night, about $502 per person. <span class="est">Estimate</span></p></div>
-    </div>
-
-    <div class="table-wrap reveal" style="margin-bottom:26px">
-      <table>
-        <caption class="sr-only">Estimated cost breakdown for 5 people, 3 nights, Airbnb</caption>
-        <thead><tr><th scope="col">Item (default plan)</th><th scope="col">Basis</th><th scope="col" class="num">Per person</th><th scope="col" class="num">Group of 5</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Flights PHX ↔ YVR, round trip</th><td>Summer nonstop estimate, US$350–$650 range; US$450 used <span class="est">Estimate</span></td><td class="num">$450</td><td class="num">$2,250</td></tr>
-          <tr><th scope="row">Lodging: Airbnb for 5</th><td>C$400/night × 3 + C$200 fees = C$1,400 <span class="est">Estimate</span></td><td class="num">$195</td><td class="num">$976</td></tr>
-          <tr><th scope="row">Transit</th><td>Canada Line both ways incl. AddFare + ~6 local trips = C$37.70 <span class="est">Estimate</span></td><td class="num">$26</td><td class="num">$131</td></tr>
-          <tr><th scope="row">Activities</th><td>Bike C$25 + Grouse download C$20 + Sea to Sky Gondola C$73.95 <span class="est">Estimate</span></td><td class="num">$83</td><td class="num">$415</td></tr>
-          <tr><th scope="row">Food</th><td>C$85/day × 4 days <span class="est">Estimate</span></td><td class="num">$237</td><td class="num">$1,186</td></tr>
-          <tr><th scope="row">Buffer (10%)</th><td>Tips, souvenirs, price changes</td><td class="num">$99</td><td class="num">$496</td></tr>
-          <tr><th scope="row">Total</th><td>3 nights, Airbnb</td><td class="num"><strong>~$1,091</strong></td><td class="num"><strong>~$5,454</strong></td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div class="cost-grid">
-      <form class="card calc" id="calc" aria-labelledby="calc-title" autocomplete="off">
-        <h3 id="calc-title">Trip calculator</h3>
-        <p class="small muted" style="margin:0">Runs only in your browser. Nothing is sent or saved anywhere.</p>
-        <div class="row2">
-          <div class="field"><span class="lbl" id="people-lbl">People</span><div class="stepper"><button type="button" id="people-minus" aria-label="Fewer people">−</button><output id="people-out" aria-labelledby="people-lbl">5</output><button type="button" id="people-plus" aria-label="More people">+</button></div></div>
-          <div class="field"><label for="nights">Nights</label><select id="nights"><option value="2">2 nights</option><option value="3" selected>3 nights</option><option value="4">4 nights</option><option value="5">5 nights</option></select></div>
-        </div>
-        <div class="field"><span class="lbl" id="lodging-lbl">Lodging</span><div class="seg" role="group" aria-labelledby="lodging-lbl"><button type="button" data-lodging="airbnb" aria-pressed="true">Airbnb for the group</button><button type="button" data-lodging="hotel" aria-pressed="false">Hotel rooms</button></div></div>
-        <div class="field"><label for="airbnb-rate">Airbnb nightly rate (CAD) <span class="est">Estimate</span></label><input type="number" id="airbnb-rate" min="0" step="any" value="400" inputmode="decimal" aria-describedby="rates-hint"></div>
-        <div class="field"><label for="hotel-rate">Hotel nightly rate per room (CAD) <span class="est">Estimate</span></label><input type="number" id="hotel-rate" min="0" step="any" value="400" inputmode="decimal" aria-describedby="rates-hint"></div>
-        <p class="small muted" id="rates-hint" style="margin:0">Found a place? Type in the actual price for either the Airbnb or the hotel. Editing a rate selects that lodging type. Airbnb also includes C$200 in fees for the whole stay (estimate).</p>
-        <div class="field"><label for="flight">Round-trip flight per person (USD)</label><input type="number" id="flight" min="0" max="5000" step="10" value="450" inputmode="decimal"></div>
-        <div class="field"><label for="food">Food per person per day (CAD): <output id="food-out">85</output></label><input type="range" id="food" min="30" max="200" step="5" value="85"></div>
-        <div class="field"><span class="lbl">Activities (CAD per person)</span>
-          <div class="checks">
-            <label class="check"><input type="checkbox" data-act="25" checked> Stanley Park bike (~3 h)<span class="p">C$25</span></label>
-            <label class="check"><input type="checkbox" data-act="20" checked> Grouse Grind gondola down<span class="p">C$20</span></label>
-            <label class="check"><input type="checkbox" data-act="73.95" checked> Sea to Sky Gondola<span class="p">C$73.95</span></label>
-            <label class="check"><input type="checkbox" data-act="76.95"> Capilano Suspension Bridge<span class="p">C$76.95</span></label>
-            <label class="check"><input type="checkbox" data-act="44"> Whistler shuttle round trip<span class="p">C$44</span></label>
-            <label class="check"><input type="checkbox" data-act="42"> Victoria ferry, foot passenger return<span class="p">C$42</span></label>
-          </div>
-        </div>
-        <div class="field"><label class="check"><input type="checkbox" id="buffer" checked> Include 10% buffer</label></div>
-        <button class="btn btn-ghost btn-sm" type="button" id="calc-reset">Reset to defaults</button>
-      </form>
-
-      <div class="results" aria-live="polite">
-        <div class="big"><div><b id="out-pp">$1,091</b><span>Per person</span></div><div><b id="out-group">$5,454</b><span id="out-group-lbl">Group of 5</span></div></div>
-        <div class="bar" id="out-bar" aria-hidden="true"></div>
-        <div class="legend"><span class="c-flight">Flights</span><span class="c-lodge">Lodging</span><span class="c-transit">Transit</span><span class="c-act">Activities</span><span class="c-food">Food</span><span class="c-buf">Buffer</span></div>
-        <div class="table-wrap">
-          <table>
-            <thead><tr><th scope="col">Item</th><th scope="col" class="num">Per person</th><th scope="col" class="num">Group</th></tr></thead>
-            <tbody id="out-rows"></tbody>
-          </table>
-        </div>
-        <p class="small muted" id="out-note"></p>
+    <!-- City nights -->
+    <div class="panel" role="tabpanel" id="panel-nights" aria-labelledby="tab-nights" tabindex="0" hidden>
+      <div class="vibe-head"><h3>City nights</h3><p>Cobblestones, waterfront lights and late dinners.</p></div>
+      <div class="cards">
+        <button class="flip reveal" type="button" aria-pressed="false">
+          <span class="flip-in">
+            <span class="face a"><img src="images/gastown-steam-clock-sm.webp" srcset="images/gastown-steam-clock-sm.webp 480w, images/gastown-steam-clock.webp 900w" sizes="(min-width:900px) 280px, (min-width:640px) 50vw, 100vw" width="480" height="853" alt="Gastown steam clock" loading="lazy" decoding="async"><span class="cap"><span class="v">City nights</span><h4>Gastown</h4><span class="h">Tap to flip →</span></span></span>
+            <span class="face b"><h4>Gastown</h4><p class="imagine">Imagine us waiting for the steam clock to whistle, then heading into a cozy bar.</p><p>Vancouver's oldest neighborhood: cobblestone streets, restaurants and bars.</p><div class="chips"><span>Walkable from downtown</span></div></span>
+          </span>
+        </button>
+        <button class="flip reveal" type="button" aria-pressed="false" style="--d:.06s">
+          <span class="flip-in">
+            <span class="face a"><img src="images/false-creek-sm.webp" srcset="images/false-creek-sm.webp 640w, images/false-creek.webp 1200w" sizes="(min-width:900px) 280px, (min-width:640px) 50vw, 100vw" width="640" height="427" alt="Science World on False Creek" loading="lazy" decoding="async"><span class="cap"><span class="v">City nights</span><h4>False Creek evenings</h4><span class="h">Tap to flip →</span></span></span>
+            <span class="face b"><h4>False Creek evenings</h4><p class="imagine">Imagine us on a tiny ferry crossing False Creek as the city lights come on.</p><p>Aquabus and False Creek Ferries link downtown, Granville Island and the surrounding neighborhoods.</p><div class="chips"><span>Waterfront walk</span></div></span>
+          </span>
+        </button>
+        <button class="flip reveal" type="button" aria-pressed="false" style="--d:.12s">
+          <span class="flip-in">
+            <span class="face a"><img src="images/skyline-flag-sm.webp" srcset="images/skyline-flag-sm.webp 640w, images/skyline-flag.webp 1200w" sizes="(min-width:900px) 280px, (min-width:640px) 50vw, 100vw" width="640" height="427" alt="Downtown Vancouver waterfront and skyline" loading="lazy" decoding="async"><span class="cap"><span class="v">City nights</span><h4>Downtown nights</h4><span class="h">Tap to flip →</span></span></span>
+            <span class="face b"><h4>Downtown nights</h4><p class="imagine">Imagine us finding a rooftop or patio with the skyline and mountains in view.</p><p>Downtown is compact and easy to get around on foot or by SkyTrain.</p><div class="chips"><span>SkyTrain nearby</span></div></span>
+          </span>
+        </button>
+        <button class="flip reveal" type="button" aria-pressed="false" style="--d:.18s">
+          <span class="flip-in">
+            <span class="face a"><img src="images/english-bay-sm.webp" srcset="images/english-bay-sm.webp 640w, images/english-bay.webp 1200w" sizes="(min-width:900px) 280px, (min-width:640px) 50vw, 100vw" width="640" height="427" alt="English Bay shoreline" loading="lazy" decoding="async"><span class="cap"><span class="v">City nights</span><h4>Beach bonfire vibes</h4><span class="h">Tap to flip →</span></span></span>
+            <span class="face b"><h4>Beach evenings</h4><p class="imagine">Imagine us on English Bay or Kitsilano Beach after dark, replaying the day.</p><p>Both beaches are easy to reach from downtown.</p><div class="chips"><span>Free</span></div></span>
+          </span>
+        </button>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ BRING ============ -->
-<section class="section alt" id="bring" aria-labelledby="bring-title">
+<!-- BAND 1 -->
+<section class="band" aria-label="Imagine us here">
+  <div class="bg" data-parallax="0.14"><img src="images/joffre-lakes-sm.webp" srcset="images/joffre-lakes-sm.webp 640w, images/joffre-lakes.webp 1200w" sizes="100vw" width="640" height="413" alt="" loading="lazy" decoding="async"></div>
+  <div class="wrap reveal-zoom">
+    <span class="imagine-label">Imagine us here</span>
+    <blockquote>Turquoise water, glacier air, and the whole crew on the trail.</blockquote>
+    <p>Glacier-fed lakes like Joffre Lakes are part of what makes this corner of BC unforgettable.</p>
+  </div>
+</section>
+
+<!-- WEEKEND SAMPLER -->
+<section class="section sampler" id="weekend" aria-labelledby="weekend-title">
   <div class="wrap">
     <div class="sec-head reveal">
-      <span class="kicker">What to bring</span>
-      <h2 id="bring-title">Checklist before we go</h2>
-      <p class="sec-lead">Tick things off as you go. Checks stay on this page only and aren't sent anywhere.</p>
+      <span class="kicker">Just ideas</span>
+      <h2 id="weekend-title">What a weekend could look like</h2>
+      <p class="sec-lead">A loose sampler for a Friday to Monday long weekend, leaving Friday and flying home Monday night. Mix, match or ignore. Nothing here is planned.</p>
     </div>
-    <div class="progress"><div class="track" aria-hidden="true"><i id="cl-bar"></i></div><span id="cl-status" aria-live="polite">0 of 0 packed</span><button class="btn btn-ghost btn-sm" type="button" id="cl-reset">Clear</button></div>
-    <div class="cl-grid">
-      <div class="card cl reveal"><h3>Documents</h3><ul>
-        <li><label><input type="checkbox"><span><strong>Passport book</strong>, valid for the trip. US citizens flying into Canada generally must show a valid US passport book.</span></label></li>
-        <li><label><input type="checkbox"><span><strong>NEXUS card</strong> (if you have one) can be used for air travel at participating airports. A passport card cannot be used to fly.</span></label></li>
-        <li><label><input type="checkbox"><span><strong>No eTA needed:</strong> US citizens are exempt from Canada's eTA requirement.</span></label></li>
-        <li><label><input type="checkbox"><span>Check passport expiry and renewal times early.</span></label></li>
-      </ul></div>
-      <div class="card cl reveal" style="--d:.05s"><h3>Money &amp; phone</h3><ul>
-        <li><label><input type="checkbox"><span>Credit card with no foreign transaction fee; tap-to-pay is widely used. <span class="est">Estimate</span></span></label></li>
-        <li><label><input type="checkbox"><span>A little Canadian cash for small vendors (optional).</span></label></li>
-        <li><label><input type="checkbox"><span>Tell your carrier about roaming, or get a travel eSIM/plan before you land.</span></label></li>
-        <li><label><input type="checkbox"><span>Travel medical insurance: Canadian public health care generally doesn't cover visitors, and the US State Department suggests considering it.</span></label></li>
-      </ul></div>
-      <div class="card cl reveal" style="--d:.1s"><h3>Packing for summer</h3><ul>
-        <li><label><input type="checkbox"><span>Light layers and a packable rain jacket; showers can happen even in summer.</span></label></li>
-        <li><label><input type="checkbox"><span>Comfortable walking shoes or trail shoes for the Grind or the Chief.</span></label></li>
-        <li><label><input type="checkbox"><span>Sunscreen, sunglasses, refillable water bottle.</span></label></li>
-        <li><label><input type="checkbox"><span>Swimsuit for the beaches or hotel pool.</span></label></li>
-      </ul></div>
-      <div class="card cl reveal"><h3>Booking deadlines</h3><ul>
-        <li><label><input type="checkbox"><span><strong>Passports:</strong> renew months ahead if needed.</span></label></li>
-        <li><label><input type="checkbox"><span><strong>Flights:</strong> book once dates are set; summer fares tend to rise closer in. <span class="est">Estimate</span></span></label></li>
-        <li><label><input type="checkbox"><span><strong>Airbnb for 5:</strong> book early; large summer rentals go fast. <span class="est">Estimate</span></span></label></li>
-        <li><label><input type="checkbox"><span><strong>Joffre Lakes day-use passes</strong> (only if added): in 2026 they opened 2 days before at 7 am PT and sold out fast.</span></label></li>
-        <li><label><input type="checkbox"><span><strong>Rocky Mountaineer</strong> (longer trip only): books out well ahead. <span class="est">Estimate</span></span></label></li>
-      </ul></div>
+    <div class="ideas">
+      <div class="idea reveal"><span class="n">Idea · Friday</span><h3>Arrive and wander</h3><ul><li>Canada Line from the airport into downtown</li><li>Granville Island for a late lunch</li><li>Sunset stroll at English Bay</li></ul></div>
+      <div class="idea reveal" style="--d:.06s"><span class="n">Idea · Saturday</span><h3>Chase the views</h3><ul><li>Sea-to-Sky shuttle toward Squamish</li><li>Sea to Sky Gondola or the Chief</li><li>Gastown after dark</li></ul></div>
+      <div class="idea reveal" style="--d:.12s"><span class="n">Idea · Sunday</span><h3>Go full adventure</h3><ul><li>Grouse Grind or Lynn Canyon</li><li>Stanley Park seawall by bike</li><li>Long dinner somewhere great</li></ul></div>
+      <div class="idea reveal"><span class="n">Idea · Monday</span><h3>One last taste</h3><ul><li>Deep Cove and Quarry Rock</li><li>Brunch by the water</li><li>Fly home Monday night</li></ul></div>
+      <div class="idea reveal" style="--d:.06s"><span class="n">Or swap in</span><h3>A day-trip day</h3><ul><li>Whistler village</li><li>Victoria by ferry</li><li>Seattle on the train</li></ul></div>
+      <div class="idea reveal" style="--d:.12s"><span class="n">Or do nothing</span><h3>Beach day</h3><ul><li>Kitsilano Beach</li><li>Patio lunch</li><li>Sunset, repeat</li></ul></div>
+    </div>
+    <p class="idea-note">Getting around is easy without a car: the Canada Line links the airport and downtown, and buses reach the North Shore.</p>
+  </div>
+</section>
+
+<!-- DAY TRIPS -->
+<section class="section" id="daytrips" aria-labelledby="daytrips-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Day trips</span>
+      <h2 id="daytrips-title">Go a little further</h2>
+      <p class="sec-lead">Each of these can fill a day if we feel like exploring. Prices are approximate.</p>
+    </div>
+    <div class="trip-grid">
+      <article class="trip reveal"><img src="images/sea-to-sky-gondola-sm.webp" width="640" height="480" alt="Sea to Sky Gondola near Squamish, on the way to Whistler" loading="lazy" decoding="async"><div class="t-body"><h3>Whistler</h3><p>Mountain village up the Sea-to-Sky Highway. Shuttles from downtown take about 1 h 45 m.</p><div class="chips"><span>Shuttle about C$44 round trip <span class="approx">Approx.</span></span></div></div></article>
+      <article class="trip reveal" style="--d:.06s"><img src="images/victoria-harbour-sm.webp" width="640" height="360" alt="Inner Harbour and the Fairmont Empress, Victoria" loading="lazy" decoding="async"><div class="t-body"><h3>Victoria by ferry</h3><p>BC Ferries crosses to Vancouver Island in about 1 h 35 m, plus the trip to the terminal.</p><div class="chips"><span>About C$21 each way on foot <span class="approx">Approx.</span></span></div></div></article>
+      <article class="trip reveal" style="--d:.12s"><img src="images/canada-line-sm.webp" width="640" height="480" alt="Canada Line train" loading="lazy" decoding="async"><div class="t-body"><h3>Seattle by train</h3><p>The Amtrak Cascades runs from Pacific Central Station to Seattle in about 4–5 hours each way, with a border crossing.</p><div class="chips"><span>From about US$50 each way <span class="approx">Approx.</span></span></div></div></article>
+      <article class="trip reveal" style="--d:.18s"><img src="images/deep-cove-sm.webp" width="640" height="427" alt="Deep Cove inlet with forested mountains" loading="lazy" decoding="async"><div class="t-body"><h3>Deep Cove</h3><p>A small waterfront village, the Quarry Rock trail and kayaks on the inlet, reachable by bus.</p><div class="chips"><span>Half-day escape</span></div></div></article>
     </div>
   </div>
 </section>
 
-<!-- ============ SOURCES ============ -->
+<!-- BAND 2 -->
+<section class="band" aria-label="Imagine us here">
+  <div class="bg" data-parallax="0.14"><img src="images/lions-gate-sm.webp" srcset="images/lions-gate-sm.webp 640w, images/lions-gate.webp 1200w" sizes="100vw" width="640" height="478" alt="" loading="lazy" decoding="async"></div>
+  <div class="wrap reveal-zoom">
+    <span class="imagine-label">Imagine us here</span>
+    <blockquote>One long weekend. A hundred stories.</blockquote>
+  </div>
+</section>
+
+<!-- SOMEDAY -->
+<section class="someday" id="someday" aria-labelledby="someday-title">
+  <div class="bg" data-parallax="0.1"><img src="images/garibaldi-lake-sm.webp" srcset="images/garibaldi-lake-sm.webp 640w, images/garibaldi-lake.webp 1200w" sizes="100vw" width="640" height="390" alt="" loading="lazy" decoding="async"></div>
+  <div class="wrap">
+    <div class="box reveal">
+      <span class="kicker" style="color:#ffd98a">Someday</span>
+      <h2 id="someday-title">The <em>Rocky Mountaineer</em> dream</h2>
+      <p>For a future, longer trip: Rocky Mountaineer's glass-dome daylight trains from Vancouver toward the Canadian Rockies. Not a long-weekend thing, but a pretty good reason to come back.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section" id="gallery" aria-labelledby="gallery-title">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Gallery</span>
+      <h2 id="gallery-title">Picture it</h2>
+      <p class="sec-lead">Tap any photo to open it full screen. Swipe or use the arrows to browse.</p>
+    </div>
+    <div class="gallery" id="gallery-grid">
+      <button class="g-item" type="button" data-full="images/skyline-flag.webp" data-caption="Downtown Vancouver waterfront and skyline"><img src="images/skyline-flag-sm.webp" width="640" height="427" alt="Downtown Vancouver waterfront and skyline" loading="lazy" decoding="async"><span>Downtown skyline</span></button>
+      <button class="g-item" type="button" data-full="images/stanley-seawall.webp" data-caption="Stanley Park seawall"><img src="images/stanley-seawall-sm.webp" width="640" height="427" alt="Stanley Park seawall" loading="lazy" decoding="async"><span>Stanley Park seawall</span></button>
+      <button class="g-item" type="button" data-full="images/granville-island.webp" data-caption="Granville Island docks"><img src="images/granville-island-sm.webp" width="640" height="427" alt="Granville Island docks" loading="lazy" decoding="async"><span>Granville Island</span></button>
+      <button class="g-item" type="button" data-full="images/gastown-steam-clock.webp" data-caption="Gastown steam clock"><img src="images/gastown-steam-clock-sm.webp" width="480" height="853" alt="Gastown steam clock" loading="lazy" decoding="async"><span>Gastown steam clock</span></button>
+      <button class="g-item" type="button" data-full="images/capilano.webp" data-caption="Capilano Suspension Bridge"><img src="images/capilano-sm.webp" width="640" height="359" alt="Capilano Suspension Bridge" loading="lazy" decoding="async"><span>Capilano Suspension Bridge</span></button>
+      <button class="g-item" type="button" data-full="images/lynn-canyon.webp" data-caption="Lynn Canyon suspension bridge"><img src="images/lynn-canyon-sm.webp" width="640" height="427" alt="Lynn Canyon suspension bridge" loading="lazy" decoding="async"><span>Lynn Canyon</span></button>
+      <button class="g-item" type="button" data-full="images/grouse-grind.webp" data-caption="Steps on the Grouse Grind"><img src="images/grouse-grind-sm.webp" width="640" height="480" alt="Steps on the Grouse Grind" loading="lazy" decoding="async"><span>Grouse Grind</span></button>
+      <button class="g-item" type="button" data-full="images/deep-cove.webp" data-caption="Deep Cove"><img src="images/deep-cove-sm.webp" width="640" height="427" alt="Deep Cove" loading="lazy" decoding="async"><span>Deep Cove</span></button>
+      <button class="g-item" type="button" data-full="images/kitsilano-beach.webp" data-caption="Kitsilano Beach"><img src="images/kitsilano-beach-sm.webp" width="640" height="427" alt="Kitsilano Beach" loading="lazy" decoding="async"><span>Kitsilano Beach</span></button>
+      <button class="g-item" type="button" data-full="images/english-bay.webp" data-caption="English Bay"><img src="images/english-bay-sm.webp" width="640" height="427" alt="English Bay shoreline" loading="lazy" decoding="async"><span>English Bay</span></button>
+      <button class="g-item" type="button" data-full="images/false-creek.webp" data-caption="Science World on False Creek"><img src="images/false-creek-sm.webp" width="640" height="427" alt="Science World on False Creek" loading="lazy" decoding="async"><span>False Creek</span></button>
+      <button class="g-item" type="button" data-full="images/lions-gate.webp" data-caption="Lions Gate Bridge from Stanley Park"><img src="images/lions-gate-sm.webp" width="640" height="478" alt="Lions Gate Bridge from Stanley Park" loading="lazy" decoding="async"><span>Lions Gate Bridge</span></button>
+      <button class="g-item" type="button" data-full="images/sea-to-sky-gondola.webp" data-caption="Sea to Sky Gondola near Squamish"><img src="images/sea-to-sky-gondola-sm.webp" width="640" height="480" alt="Sea to Sky Gondola near Squamish" loading="lazy" decoding="async"><span>Sea to Sky Gondola</span></button>
+      <button class="g-item" type="button" data-full="images/stawamus-chief.webp" data-caption="Howe Sound from the Stawamus Chief area"><img src="images/stawamus-chief-sm.webp" width="640" height="436" alt="Howe Sound from the Stawamus Chief area" loading="lazy" decoding="async"><span>Stawamus Chief</span></button>
+      <button class="g-item" type="button" data-full="images/victoria-harbour.webp" data-caption="Inner Harbour, Victoria"><img src="images/victoria-harbour-sm.webp" width="640" height="360" alt="Inner Harbour, Victoria" loading="lazy" decoding="async"><span>Victoria Inner Harbour</span></button>
+      <button class="g-item" type="button" data-full="images/joffre-lakes.webp" data-caption="Joffre Lakes"><img src="images/joffre-lakes-sm.webp" width="640" height="413" alt="Joffre Lakes" loading="lazy" decoding="async"><span>Joffre Lakes</span></button>
+    </div>
+    <p class="small muted" style="margin-top:10px">Photos are license-free images from Wikimedia Commons, credited in the README.</p>
+  </div>
+</section>
+
+<!-- GOOD TO KNOW -->
+<section class="section" id="goodtoknow" aria-labelledby="gtk-title" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="kicker">Good to know</span>
+      <h2 id="gtk-title">Tiny tips</h2>
+    </div>
+    <div class="gtk">
+      <div class="tip reveal"><span class="ico" aria-hidden="true">🛂</span><div><h3>Bring your passport</h3><p>You need a passport to fly to Canada. A NEXUS card also works for air travel.</p></div></div>
+      <div class="tip reveal" style="--d:.06s"><span class="ico" aria-hidden="true">🚆</span><div><h3>Skip the rental car</h3><p>The Canada Line runs from the airport to downtown, and transit covers most of the city.</p></div></div>
+      <div class="tip reveal" style="--d:.12s"><span class="ico" aria-hidden="true">🧥</span><div><h3>Pack a light layer</h3><p>Evenings by the water can be cool, so bring a light jacket.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SOURCES -->
 <section class="section sources" id="sources" aria-labelledby="sources-title">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="kicker">Sources</span><h2 id="sources-title">Where the facts come from</h2><p class="sec-lead">Checked December 29, 2026. Anything not confirmed on an official page is marked as an estimate.</p></div>
+    <div class="sec-head reveal"><span class="kicker">Sources</span><h2 id="sources-title">Where the facts come from</h2><p class="sec-lead">Prices are approximate and can change.</p></div>
     <ol>
-      <li><a href="https://www.translink.ca/transit-fares/pricing-and-fare-zones" target="_blank" rel="noopener noreferrer">TransLink: pricing, fare zones and YVR AddFare</a></li>
-      <li><a href="https://www.translink.ca/transit-fares/transferring-and-addfare" target="_blank" rel="noopener noreferrer">TransLink: transfers and AddFare</a></li>
+      <li><a href="https://www.translink.ca/transit-fares/pricing-and-fare-zones" target="_blank" rel="noopener noreferrer">TransLink: fares and airport service</a></li>
       <li><a href="https://www.seatoskygondola.com/hours-and-prices/" target="_blank" rel="noopener noreferrer">Sea to Sky Gondola: hours and prices</a></li>
-      <li><a href="https://yvrskylynx.com/prices/" target="_blank" rel="noopener noreferrer">YVR Skylynx: prices</a></li>
-      <li><a href="https://epicrides.ca/" target="_blank" rel="noopener noreferrer">Epic Rides: fares and trip time</a></li>
-      <li><a href="https://www.rockymountaineer.com/blog/after-20-years-we-reflect-our-rainforest-gold-rush-route" target="_blank" rel="noopener noreferrer">Rocky Mountaineer: Rainforest to Gold Rush route not continuing in 2027</a></li>
-      <li><a href="https://bcparks.ca/reservations/day-use-passes/" target="_blank" rel="noopener noreferrer">BC Parks: day-use passes (Joffre Lakes, Garibaldi)</a></li>
-      <li><a href="https://www.vancouvertrails.com/blog/joffre-lakes-2026/" target="_blank" rel="noopener noreferrer">Vancouver Trails: Joffre Lakes 2026 closures</a></li>
+      <li><a href="https://epicrides.ca/" target="_blank" rel="noopener noreferrer">Epic Rides: Whistler shuttle fares and trip time</a></li>
+      <li><a href="https://www.grousemountain.com/grousegrind/download-ticket" target="_blank" rel="noopener noreferrer">Grouse Mountain: Grouse Grind download ticket</a></li>
       <li><a href="https://www.vancouvertrails.com/trails/grouse-grind/" target="_blank" rel="noopener noreferrer">Vancouver Trails: Grouse Grind</a></li>
-      <li><a href="https://www.grousemountain.com/grousegrind/download-ticket" target="_blank" rel="noopener noreferrer">Grouse Mountain: download ticket</a></li>
       <li><a href="https://deepcovebc.ca/quarry-rock-hike/" target="_blank" rel="noopener noreferrer">Deep Cove: Quarry Rock hike</a></li>
       <li><a href="https://www.outdoorvancouver.ca/trail-guide-the-chief/" target="_blank" rel="noopener noreferrer">Outdoor Vancouver: Stawamus Chief</a></li>
-      <li><a href="https://www.outdoorvancouver.ca/featured-trail-garibaldi-lake/" target="_blank" rel="noopener noreferrer">Outdoor Vancouver: Garibaldi Lake</a></li>
-      <li><a href="http://www.garibaldilake.com/hiking/panorama-ridge/" target="_blank" rel="noopener noreferrer">Garibaldi Lake: Panorama Ridge</a></li>
-      <li><a href="https://besthikesbc.ca/joffre-lakes/" target="_blank" rel="noopener noreferrer">Best Hikes BC: Joffre Lakes</a></li>
-      <li><a href="https://www.bcferries.com/routes-fares/ferry-fares" target="_blank" rel="noopener noreferrer">BC Ferries: fares (effective Dec 9, 2026)</a></li>
+      <li><a href="https://www.bcferries.com/routes-fares/ferry-fares" target="_blank" rel="noopener noreferrer">BC Ferries: fares</a></li>
       <li><a href="https://mybikesandblades.com/shop/" target="_blank" rel="noopener noreferrer">Bikes and Blades: rental prices</a></li>
-      <li><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/eligibility.html" target="_blank" rel="noopener noreferrer">Canada.ca: eTA eligibility (US citizens exempt)</a></li>
+      <li><a href="https://www.vancouvertourism.org/capilano-suspension-bridge/" target="_blank" rel="noopener noreferrer">Capilano Suspension Bridge price (third-party guide)</a></li>
+      <li><a href="https://www.vancouverplanner.com/vancouver-to-seattle-train/" target="_blank" rel="noopener noreferrer">Amtrak Cascades to Seattle (third-party guide)</a></li>
+      <li><a href="https://www.rockymountaineer.com/blog/after-20-years-we-reflect-our-rainforest-gold-rush-route" target="_blank" rel="noopener noreferrer">Rocky Mountaineer</a></li>
       <li><a href="https://ca.usembassy.gov/services/visiting-canada/" target="_blank" rel="noopener noreferrer">US Embassy Canada: US citizens visiting Canada</a></li>
-      <li><a href="https://www.bankofcanada.ca/rates/exchange/daily-exchange-rates/" target="_blank" rel="noopener noreferrer">Bank of Canada: daily exchange rates</a></li>
-      <li><a href="https://www.airlineinformation.com/PHX-YVR" target="_blank" rel="noopener noreferrer">Airline Information: PHX–YVR nonstop flights</a></li>
-      <li><a href="https://www.vancouverplanner.com/vancouver-to-seattle-train/" target="_blank" rel="noopener noreferrer">Vancouver Planner: Amtrak Cascades to Seattle</a></li>
+      <li><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html" target="_blank" rel="noopener noreferrer">Canada.ca: entry requirements</a></li>
     </ol>
   </div>
 </section>
 
-<!-- ============ VOTE ============ -->
-<section class="section vote" id="vote" aria-labelledby="vote-title">
-  <div class="bg" id="vote-bg"><img src="images/joffre-lakes-sm.webp" srcset="images/joffre-lakes-sm.webp 640w, images/joffre-lakes.webp 1200w" sizes="100vw" width="640" height="413" alt="" loading="lazy" decoding="async"></div>
+<!-- VOTE -->
+<section class="vote" id="vote" aria-labelledby="vote-title">
+  <div class="bg" data-parallax="0.14"><img src="images/stanley-seawall-sm.webp" srcset="images/stanley-seawall-sm.webp 640w, images/stanley-seawall.webp 1200w" sizes="100vw" width="640" height="427" alt="" loading="lazy" decoding="async"></div>
   <div class="wrap">
-    <span class="kicker">Your vote</span>
-    <h2 id="vote-title">Mountains on Friday. <em>Ocean by sunset.</em></h2>
-    <p>Three days, the five of us, one unforgettable long weekend. If Vancouver gets your vote, tap below and text Kyle.</p>
+    <span class="kicker" style="color:#ffd98a">Your vote</span>
+    <h2 id="vote-title">Vote<em>Vancouver.</em></h2>
+    <p>Friday to Monday, mountains and ocean, and the crew together. If Vancouver gets your vote, tap below and text Kyle.</p>
     <div class="vote-actions">
       <button class="btn btn-gold btn-xl" type="button" id="vote-yes" aria-pressed="false">I'm in for Vancouver 🏔️</button>
       <a class="btn btn-ghost btn-xl" id="vote-sms" href="sms:?&amp;body=I%27m%20in%20for%20Vancouver!%20%F0%9F%8F%94%EF%B8%8F">Text Kyle my vote</a>
@@ -449,26 +365,24 @@
     <div class="confirm" id="vote-confirm" hidden role="status">
       <strong>You're in!</strong> Now send Kyle a text so your vote counts:<br><span class="sms-text">I'm in for Vancouver! 🏔️</span>
     </div>
-    <p class="tally" id="vote-tally">No votes recorded on this phone yet.</p>
-    <p class="small" style="opacity:.75">The “I'm in” button only shows a message on your screen. The text button opens your own messaging app with the message filled in and no recipient, so you choose who gets it. Nothing is collected.</p>
+    <p class="tally" id="vote-tally"></p>
+    <p class="small" style="opacity:.78">The "I'm in" button only shows a message on your screen. The text button opens your own messaging app with the message filled in and no recipient, so you choose who gets it. Nothing is collected.</p>
   </div>
 </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <div><strong>Trip pitch by Kyle Agee</strong> for a friends' long weekend. Not affiliated with any business or tourism office.</div>
-    <div>All prices are estimates and may change. Photos are license-free images credited in the README.</div>
-    <div>Exchange rate: 1 USD = 1.4339 CAD (Bank of Canada, Dec 24, 2026).</div>
+    <div><strong>Trip inspiration by Kyle Agee</strong> for a friends' long weekend. Not affiliated with any business or tourism office.</div>
+    <div>Prices are approximate and may change. Photos are license-free images credited in the README.</div>
   </div>
 </footer>
 
 <nav class="mobilebar" id="mobilebar" aria-label="Quick links">
-  <a href="#itinerary">Itinerary</a>
-  <a href="#costs">Costs</a>
+  <a href="#vibes">Vibes</a>
+  <a href="#daytrips">Day trips</a>
   <a href="#vote" class="vote-link">Vote</a>
 </nav>
-<div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
   <button class="lb-btn lb-close" type="button" id="lb-close" aria-label="Close photo viewer">×</button>

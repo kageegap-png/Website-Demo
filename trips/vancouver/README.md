@@ -7,54 +7,46 @@ A personal, single-page static site to help Kyle's friends vote for a Vancouver,
 - Files: `index.html`, `css/style.css`, `js/theme.js` (theme bootstrap), `js/app.js`, `images/` (WebP, with `-sm` versions for cards and mobile), `fonts/`, `favicon.svg`, `screenshot-full-desktop.png` (1440 px), `screenshot-full-mobile.png` (390 px).
 - Site files are about 4.3 MB, mostly images. The large image versions load only when a gallery photo is opened in the lightbox; everything below the fold is lazy-loaded.
 
-## Assumptions (shown on the page so Kyle can correct them)
-5 people · flying from Phoenix (PHX) · long weekend (about 2–3 days on the ground, costed as 3 nights) · summer 2027 · mid-range budget.
+## v2 changes
+- Removed the assumptions box, the cost section and the interactive trip calculator.
+- Tone is now an inspiration showcase. Timing is mentioned lightly as "a Friday to Monday long weekend".
+- Activities are grouped by vibe (Adventure, Views, Food, City nights) instead of a fixed itinerary, with "imagine us here" full-bleed photo bands.
+- Added a "What a weekend could look like" sampler, labeled as ideas, not a plan.
+- Day trips are their own section. The Rocky Mountaineer is a "someday" mention.
+- Rough "about" price hints stay where helpful and are labeled approximate.
+- Added a small "Good to know" ("Tiny tips") section.
+- Bigger full-viewport cinematic photo hero (no video), parallax photo bands, scroll reveals, flip cards, lightbox gallery, dark mode, and a sticky mobile bar (Vibes / Day trips / Vote).
+- Reused the v1 images, fonts, CSS and JS. No new images were added. The v1 site is kept at `../vancouver-trip-v1-backup/`.
 
 ## Sections (top to bottom)
-1. **Hero: Why Vancouver.** Parallax photo hero, headline, two CTAs, quick stats.
-2. **Assumptions strip.** The five assumptions plus the exchange rate.
-3. **Why Vancouver.** Six reason cards, plus three flip cards (hover, tap, or keyboard focus).
-4. **Day-by-day itinerary.** Tabs for Day 1 (arrive + city), Day 2 (Sea-to-Sky / Squamish) and Day 3 (North Shore + fly home), each split into morning, afternoon and evening. Arrow keys, Home and End move between tabs. Includes an optional add-on day (Whistler or Victoria).
-5. **Trains, gondolas and shuttles.** Canada Line from YVR with the YVR AddFare, local transit, Skylynx and Epic Rides shuttles, Sea to Sky Gondola, and a note that the Rocky Mountaineer Whistler route is not running in 2027. Price, duration and a "worth it?" verdict for each. Table on desktop, cards on phones.
-6. **Hikes.** Filterable by difficulty: All, Easy, Moderate, Hard, Stretch / more time. Lynn Canyon, Quarry Rock, Grouse Grind, Stawamus Chief, Joffre Lakes (stretch), Garibaldi Lake / Panorama Ridge (stretch). Each lists difficulty, distance, time and how to get there without a car.
-7. **City things to do.** Hover cards (seawall bikes, Granville Island, Gastown, Capilano, food spots, Whistler/Victoria) and a 16-photo lightbox gallery with category filters, arrows, keyboard, swipe, Esc, and focus trap/return.
-8. **If we had more time.** Rocky Mountaineer, Amtrak Cascades to Seattle, Garibaldi / Panorama Ridge.
-9. **Costs.** Airbnb vs hotel comparison, a breakdown table per person and for the group of 5, and an interactive calculator (people, nights, Airbnb vs hotel, editable Airbnb and hotel nightly rates, flight price, daily food, activity toggles, buffer). Client-side only; nothing is sent or saved.
-10. **What to bring.** Checklist: passport / NEXUS, no eTA for US citizens, money and phone, packing, booking deadlines. Progress counter; in-memory only.
-11. **Sources.** Links to the sources used.
-12. **Vote for Vancouver.** "I'm in for Vancouver" button with a local confirmation and confetti, plus a "Text Kyle my vote" `sms:` link with the message prefilled and no phone number. No form, nothing collected.
+1. **Hero.** Full-viewport photo, "Imagine us in Vancouver.", Friday to Monday long weekend, Explore the vibes / Vote Vancouver.
+2. **Intro.** A big-trip feeling, close enough for a long weekend, plus vibe chips.
+3. **Vibes (#vibes).** Tabs for Adventure, Views, Food and City nights. Cards flip on hover, tap or keyboard focus. Arrow keys move between tabs.
+4. **Imagine us here band.** Full-bleed parallax photo.
+5. **What a weekend could look like (#weekend).** Sampler ideas for arrival and wander, chase the views, and go full adventure, plus one last taste. Ideas, not a plan.
+6. **Day trips (#daytrips).** Go a little further: Whistler, Victoria and nearby.
+7. **Someday band.** The Rocky Mountaineer dream, for a future longer trip.
+8. **Gallery (#gallery).** "Picture it", lightbox with arrows, keyboard, swipe, Esc, and focus trap/return.
+9. **Good to know (#goodtoknow).** Tiny tips, including bringing a passport for air travel.
+10. **Sources (#sources).** Links to the sources used.
+11. **Vote (#vote).** "I'm in for Vancouver" with a local confirmation and confetti, plus a "Text Kyle my vote" `sms:` link. No form, nothing collected.
 
-Also: sticky header with section nav, dark mode toggle (saved in localStorage, follows the device setting by default), scroll-reveal animations, sticky mobile bottom bar (Itinerary / Costs / Vote, hides over the vote section), and a footer noting this is a trip pitch, prices are estimates, and photos are credited here.
+Also: sticky header, dark mode toggle (saved in localStorage, follows the device setting by default), scroll reveals, sticky mobile bottom bar (Vibes / Day trips / Vote, hides over the vote section).
 
-No video is used. The hero is a parallax photo, which keeps the page light; parallax and animations turn off with `prefers-reduced-motion`.
+No video. Parallax and animations turn off with `prefers-reduced-motion`.
 
-## Key cost numbers (estimates, USD)
-Exchange rate: **1 USD = 1.4339 CAD**, Bank of Canada daily rate for **Dec 24, 2026** (latest published when checked on Dec 29, 2026).
-
-| Plan | Per person | Group of 5 | Lodging per person |
-|---|---|---|---|
-| 3 nights, Airbnb for 5 (default) | ~$1,091 | ~$5,454 | ~$195 |
-| 3 nights, hotels (3 rooms) | ~$1,428 | ~$7,142 | ~$502 |
-| 2 nights, Airbnb for 5 | ~$964 | ~$4,821 | ~$139 |
-| 2 nights, hotels (3 rooms) | ~$1,179 | ~$5,895 | ~$335 |
-
-Default breakdown per person (3 nights, Airbnb): flights $450, lodging $195, transit $26, activities $83, food $237, 10% buffer $99.
-
-Calculator assumptions (all estimates): Airbnb C$400/night + C$200 fees (lowered at Kyle's suggestion); both Airbnb and hotel nightly rates can be edited in the calculator, and Reset restores the defaults; hotel C$400/room/night, 2 people per room; flights US$450 round trip; transit C$37.70 per person (Canada Line from YVR C$11.60 incl. AddFare, back C$5.10, six 1-zone trips at C$3.50); food C$85 per person per day for nights + 1 days; activities default to bike C$25, Grouse download C$20, Sea to Sky Gondola C$73.95.
+## Prices
+Any prices on the page are rough "about" hints in CAD or USD, labeled approximate. The cost breakdown and calculator from v1 were removed.
 
 ## Estimates and things not verified
 - **All prices are estimates.** Official pages were checked on Dec 29, 2026, but summer 2027 prices are not published.
-- **Flights PHX–YVR:** the US$350–$650 summer range and US$450 default are estimates, not quotes. Nonstop service by WestJet, Air Canada and Porter (about 3 h 10 m–3 h 25 m) comes from a schedule site.
-- **Lodging:** Airbnb and hotel nightly rates are estimates. A third-party site lists summer downtown hotel rates around C$395–$480+.
-- **Food:** C$85 per person per day is an estimate.
 - **Skylynx fares** are the 2026–27 winter/spring rates; summer 2027 fares may differ.
 - **Canada Line travel time** (~25 min) and **Squamish shuttle time** (~1 h) are estimates.
-- **Capilano price** (C$76.95 online) comes from a third-party guide; the official page did not show prices in the fetched text.
+- **Capilano price** (about C$74 online) comes from a third-party guide.
 - **Amtrak Cascades** schedule, duration and fares come from a third-party guide, not Amtrak.
-- **Rocky Mountaineer prices** are only described as "thousands of dollars per person"; no official 2027 price was confirmed.
+- **Rocky Mountaineer prices** were not confirmed for 2027.
 - **Joffre Lakes and Garibaldi day-use pass rules** are the 2026 rules; 2027 rules are not published yet.
-- **Summer weather** description is general, not from a climate table.
-- **NEXUS:** the US Embassy says NEXUS card holders may enter Canada by air through certain airports. A passport book is the safest document.
+- **NEXUS:** a passport book is the safest document for air travel.
 - Trail distances and times come from trail guides and vary by source.
 
 ## Sources
@@ -107,5 +99,8 @@ All photos are from Wikimedia Commons, stored locally, resized and converted to 
 
 Fonts (SIL Open Font License 1.1, self-hosted, from Google Fonts): Space Grotesk (Florian Karsten), DM Sans (Colophon Foundry, Indian Type Foundry, Jonny Pinhorn), Playfair Display (Claus Eggers Sørensen). The favicon is an original SVG.
 
-## Self-check
-Headless Chrome (Playwright) at 1440 and 390 wide (touch emulation at 390), plus `file://`, dark color scheme and reduced motion: 286 checks. All checks passed when served over HTTP. The only failures were 3 checks when opening the file directly with `file://`, where Chrome blocks font preloads; serve the folder over HTTP to load the fonts. Covered: console errors, failed requests, broken images, horizontal overflow, sticky header, day tabs and keyboard, hike and gallery filters, lightbox (including mouse and touch swipes), flip cards on focus, click and tap (including flipping back), calculator math and editable lodging rates, dark mode and persistence, checklist, vote and sms link, mobile bar, tap targets ≥ 44 px, external links, button types. Not tested on a real phone or in Safari.
+## Self-check (v2)
+Headless Chrome (Playwright) over HTTP at 1440 and 390 (touch at 390), plus dark color scheme: 150 checks, 142 passed. The 8 failures are 2 test-script issues repeated across the 4 runs, not site bugs:
+- "no element extends past viewport" flagged the hero parallax image, which is 2 px wider than the viewport but clipped by its `overflow:hidden` parent. Page scroll width equals the viewport at both 1440 and 390.
+- "flip card flips on keyboard focus" tabbed once from the vibe tab, which lands on the tab panel, not a card. Tabbing on to the first card does flip it (`:focus-visible`).
+Passed: console errors, failed/external requests, broken images, horizontal overflow, header behavior, vibe tabs, flip cards on click and tap (including flipping back), lightbox open/next/prev/swipe/Esc, vote, mobile bar and its links, tap targets ≥ 44 px, internal anchors, external links, button types, and no remaining calculator/assumptions/cost references. Not tested on a real phone or in Safari.
